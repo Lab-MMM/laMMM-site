@@ -1,11 +1,11 @@
 ---
 title: "Teaching"
-subtitle: "I teach."
+subtitle: "Here you can find some of the classes and teaching materials I use in my courses."
 title-block-banner: false
 ---
 
 
-## Class 1
+## Open science and computational reproducibility
 
 ::: {.grid}
 
@@ -16,16 +16,16 @@ title-block-banner: false
 
 ::: {.g-col-12 .g-col-md-10}
 
-[Fall 2024](https://www.google.com), &nbsp; [Fall 2023](https://www.google.com)
+[Fall 2026](https://lab-mmm.github.io/Disciplina_Reprodutibilidade_Computacional_Ciencia_Aberta/about.html), &nbsp; [Fall 2024](https://gabrielnakamura.github.io/USP_reproducibility_BIE5798/) with Melina Souza
 
-Class 1 introduction.
-
-:::
+In this course, students are introduced to key concepts of open science, as well as tools and techniques for developing reproducible research projects.
 
 :::
 
+:::
 
-## Class 2
+
+## Principles of programming for biological sciences
 
 ::: {.grid}
 
@@ -36,29 +36,9 @@ Class 1 introduction.
 
 ::: {.g-col-12 .g-col-md-10}
 
-[Spring 2025](https://www.google.com), &nbsp; [Fall 2023](https://www.google.com)
+[Spring 2026](https://disciplinas-gn.github.io/Disciplina_UFMG_FundamentosProgramacao/), &nbsp
 
-Class 2 introduction.
-
-:::
-
-:::
-
-
-## Class 3
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-2}
-![](files/images/placeholder3.JPG)
-
-:::
-
-::: {.g-col-12 .g-col-md-10}
-
-[Spring 2025](https://www.google.com), &nbsp; [Spring 2024](https://www.google.com)
-
-Class 3 introduction. 
+The course introduces students to fundamental programming concepts and computational tools for biological sciences. Through practical exercises, students learn to develop algorithms, work with data structures, write functions, and implement basic programming solutions to biological problems.
 
 :::
 

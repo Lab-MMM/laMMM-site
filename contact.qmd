@@ -4,21 +4,17 @@ description-meta: "Reach out to me with questions and comments"
 title-block-banner: false
 ---
 
-<center>
+## Location and schedule
 
-**Quarto Academic**
-
-School
-
-College
-
-University
-
-Address: 
-
-Phone: 
-
-E-mail: 
+**Location:** ICB — Institute of Biological Sciences, Room E3-250 — UFMG, Pampulha Campus.
 
 
-</center>
+<iframe
+  src="https://www.google.com/maps/place/ICB+-+Institute+of+Biological+Sciences/@-19.8678475,-43.9695657,17z/data=!3m1!4b1!4m6!3m5!1s0xa690f4130d8481:0xec4790cfb0ad5731!8m2!3d-19.8678526!4d-43.9669854!16s%2Fg%2F1pzvxjc18?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+  width="100%"
+  height="450"
+  style="border:0;"
+  allowfullscreen=""
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>

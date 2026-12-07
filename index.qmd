@@ -1,7 +1,7 @@
 ---
-title: "Quarto Academic, PhD"
+title: ""
 description-meta: "Quarto Academic Website Template adapted by Dr. Gang He"
-image: "files/images/placeholder4.JPG"
+image: "files/images/placeholder5.png"
 page-navigation: false
 toc: false
 #sidebar: false
@@ -67,26 +67,17 @@ listing:   # Comment the listing section and delete corresponding lines in the i
 
 :::{#hero-heading}
 
-I'm a [Quarto Academeic Website Template](https://github.com/drganghe/quarto-academic-website-template) adapted by [Dr. Gang He](http://drganghe.github.io).
+The **M³ Lab (Macroevolution, Macroecology and Methods)** is a research group based at the Institute of Biological Sciences of the Federal University of Minas Gerais (UFMG), Brazil.
 
-I'm a template that you can fork to build your own website with easy adaptation and deployment.
+We investigate the patterns and processes underlying biodiversity across spatial and temporal scales. Our research integrates macroecology, macroevolution and biogeography with quantitative methods to understand how biodiversity originates, is distributed and changes through time.
 
-I can automatically generate a neat publication list from an Excel file and enabling categories and filters.
+We are particularly interested in:
 
-Check [Quarto Academic Website Examples and Tips](https://drganghe.github.io/quarto-academic-site-examples.html) and [README.md](https://github.com/drganghe/quarto-academic-website-template/blob/main/README.md) for more detailed instructions.
+- **Macroevolution and diversification:** understanding how speciation, extinction and dispersal shape biodiversity through deep time.
+- **Biogeography and endemism:** exploring how geographic and evolutionary processes shape species distributions and regional biodiversity.
+- **Quantitative methods:** developing statistical methods, computational tools and analytical approaches to investigate biodiversity patterns.
 
-## Experience
-
-- Researcher, Univerisity
-- Consultant, Company
-- Intern, Institute
-
-## Education
-
-- PhD, Univerisity
-- Master, Univerisity
-- Bachelor, Univerisity
-
+We combine phylogenetic comparative methods, biodiversity databases and fossil records to address questions in ecology and evolution.
 :::
 
 
