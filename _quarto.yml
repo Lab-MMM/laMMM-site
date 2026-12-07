@@ -64,3 +64,18 @@ format:
     toc: true
     code-copy: true
     code-link: true
+
+babelquarto:
+  languagelinks: navbar
+  languagecodes:
+    - name: pt
+      text: "Português"
+    - name: en
+      text: "English"
+  mainlanguage: "en"
+  languages: ["pt"]
+
+title-pt: "M³"
+description-pt: "Laboratório de Macroecologia, Macroevolução e Métodos"
+
+lang: en

@@ -1,0 +1,78 @@
+---
+title: ""
+description-meta: "Quarto Academic Website Template adapted by Dr. Gang He"
+image: "files/images/lab_logo_pt.png"
+page-navigation: false
+toc: false
+#sidebar: false
+page-layout: full
+
+about:
+  id: hero-heading
+  template: trestles
+  image-width: 70%
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/Lab-MMM
+      target: _blank
+    - icon: graduation-cap
+      text: Lattes
+      href: http://lattes.cnpq.br/2456515948049565
+      target: _blank
+    - icon: envelope
+      text: E-mail
+      href: mailto:gabrielnakamura@icb.ufmg.br    
+    - text: "{{< ai orcid >}} ORCID"   # use academic icons, "" are needed, you also need to install the fontawesome extension
+      href: https://orcid.org/my-orcid?orcid=0000-0002-5144-5312
+      target: _blank
+    - text: "{{< ai google-scholar >}} Google Scholar"
+      href: https://scholar.google.com/citations?user=lc94VyYAAAAJ&hl=en
+      target: _blank
+#    - text: "{{< ai researchgate >}} Research Gate"
+#      href: https://www.researchgate.net
+#      target: _blank
+
+listing:   # Comment the listing section and delete corresponding lines in the index.qmd file to remove the recent posts
+  - id: recent-posts
+    contents: 
+      - posts
+      - posts/post-links.yml
+    exclude:
+      title: ""
+    type: grid
+    max-items: 3
+#    image-height: 150px
+    page-size: 3 #set same as max-times to remove the page number setting
+    fields: [image, date, title, subtitle]
+    max-description-length: 75
+    sort: 
+      - "date desc"
+      - "title asc"
+---
+
+:::{#hero-heading}
+
+O **Laboratório M³ (Macroevolução, Macroecologia e Métodos)** é um grupo de pesquisa sediado no Instituto de Ciências Biológicas da Universidade Federal de Minas Gerais (UFMG), em Belo Horizonte, Brasil.
+
+Investigamos os padrões e processos que estruturam a biodiversidade em diferentes escalas espaciais e temporais. Nossa pesquisa integra macroecologia, macroevolução e biogeografia a métodos quantitativos para compreender como a biodiversidade se origina, se distribui e se transforma ao longo do tempo.
+
+Temos interesse especial nos seguintes temas:
+
+- **Macroevolução e diversificação:** compreender como os processos de especiação, extinção e dispersão moldam a biodiversidade ao longo do tempo geológico.
+- **Biogeografia e endemismo:** investigar como processos geográficos e evolutivos moldam a distribuição das espécies e a biodiversidade regional.
+- **Métodos quantitativos:** desenvolver métodos estatísticos, ferramentas computacionais e abordagens analíticas para investigar padrões de biodiversidade.
+
+Combinamos métodos comparativos filogenéticos, bancos de dados de biodiversidade e registros fósseis para investigar questões em ecologia e evolução.
+
+:::
+
+<!-- Delete the following section and delete corresponding lines in the yaml part to remove the recent posts -->
+## Publicações recentes
+
+Confira nossas últimas [Publicações](posts.qmd#category=paper), [Notícias](posts.qmd#category=news), [Eventos](posts.qmd#category=event) e [Mais »](/posts.qmd)
+
+:::{#recent-posts}
+:::
+
+<p align="right">[Todas as postagens »](/posts.qmd)</p>

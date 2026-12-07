@@ -1,47 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://LaMMM.github.io/pt/index.html</loc>
+    <lastmod>2026-12-07T21:53:09.919Z</lastmod>
+  </url>
+  <url>
     <loc>https://LaMMM.github.io/posts.html</loc>
-    <lastmod>2026-12-07T14:27:24.674Z</lastmod>
+    <lastmod>2026-12-07T21:53:02.075Z</lastmod>
   </url>
   <url>
     <loc>https://LaMMM.github.io/publications.html</loc>
-    <lastmod>2026-12-07T20:50:33.437Z</lastmod>
+    <lastmod>2026-12-07T21:53:02.077Z</lastmod>
   </url>
   <url>
     <loc>https://LaMMM.github.io/projects.html</loc>
-    <lastmod>2026-12-07T20:41:59.468Z</lastmod>
+    <lastmod>2026-12-07T21:53:02.075Z</lastmod>
   </url>
   <url>
     <loc>https://LaMMM.github.io/posts/news-title/index.html</loc>
-    <lastmod>2026-12-07T20:45:58.117Z</lastmod>
+    <lastmod>2026-12-07T21:53:02.072Z</lastmod>
   </url>
   <url>
     <loc>https://LaMMM.github.io/posts/paper-title/index.html</loc>
-    <lastmod>2026-12-07T14:27:24.677Z</lastmod>
+    <lastmod>2026-12-07T21:53:02.074Z</lastmod>
   </url>
   <url>
     <loc>https://LaMMM.github.io/teaching.html</loc>
-    <lastmod>2026-12-07T19:10:20.816Z</lastmod>
+    <lastmod>2026-12-07T21:53:02.080Z</lastmod>
   </url>
   <url>
     <loc>https://LaMMM.github.io/pub-listing.html</loc>
-    <lastmod>2026-12-07T19:23:07.872Z</lastmod>
+    <lastmod>2026-12-07T21:53:02.076Z</lastmod>
   </url>
   <url>
     <loc>https://LaMMM.github.io/contact.html</loc>
-    <lastmod>2026-12-07T20:13:24.770Z</lastmod>
+    <lastmod>2026-12-07T21:53:02.024Z</lastmod>
   </url>
   <url>
     <loc>https://LaMMM.github.io/posts/event-title/index.html</loc>
-    <lastmod>2026-12-07T14:27:24.674Z</lastmod>
+    <lastmod>2026-12-07T21:53:02.072Z</lastmod>
   </url>
   <url>
     <loc>https://LaMMM.github.io/index.html</loc>
-    <lastmod>2026-12-07T21:01:13.597Z</lastmod>
+    <lastmod>2026-12-07T21:53:02.069Z</lastmod>
   </url>
   <url>
     <loc>https://LaMMM.github.io/people.html</loc>
-    <lastmod>2026-12-07T20:40:23.356Z</lastmod>
+    <lastmod>2026-12-07T21:53:02.071Z</lastmod>
+  </url>
+  <url>
+    <loc>https://LaMMM.github.io/index.pt.html</loc>
+    <lastmod>2026-12-07T21:21:18.828Z</lastmod>
   </url>
 </urlset>
