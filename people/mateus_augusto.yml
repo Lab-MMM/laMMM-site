@@ -1,0 +1,10 @@
+    - path: https://drganghe.github.io/quarto-academic-website-template
+      image: "/files/profiles/profile3.JPG"
+      title: "Mateus Augusto"
+      lastname: "Augusto"
+#      author: 
+      subtitle: "Masters Student - UFMG"
+#      date: "2024-03-12"
+      categories: [Masters Student] 
+      started: "2026"
+      ended: ""

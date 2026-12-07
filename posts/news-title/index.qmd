@@ -1,6 +1,6 @@
 ---
-title: "News item"
-description: "About new item"
+title: "Divulgação"
+description: "Texto para a newsletter da SBBE"
 author: "News"
 date: "2024-06-24"
 categories: [news]

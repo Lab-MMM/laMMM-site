@@ -4,14 +4,14 @@
     "href": "posts.html",
     "title": "What’s New & Updated",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nQuarto Academic Website Examples and Tips\n\n\n\n\n\n\nnews\n\n\n\nExamples and tips for Quarto Academic Website\n\n\n\n\n\nOct 15, 2024\n\n\nDr. Gang He\n\n\n\n\n\n\n\n\n\n\n\n\nEvent item\n\n\n\n\n\n\nevent\n\npresentation\n\n\n\nAbout Event item.\n\n\n\n\n\nSep 3, 2024\n\n\nEvent\n\n\n\n\n\n\n\n\n\n\n\n\nNews item\n\n\n\n\n\n\nnews\n\n\n\nAbout new item\n\n\n\n\n\nJun 24, 2024\n\n\nNews\n\n\n\n\n\n\n\n\n\n\n\n\nCan quantum-mechanical description of physical reality be considered complete?\n\n\nPhysical Review\n\n\n\npaper\n\n\n\nOne is thus led to conclude that the description of reality as given by a wave function is not complete.\n\n\n\n\n\nMay 15, 1935\n\n\nAlbert Einstein, Boris Podolsky, Nathan Rosen\n\n\n\n\n\nNo matching items"
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nQuarto Academic Website Examples and Tips\n\n\n\n\n\n\nnews\n\n\n\nExamples and tips for Quarto Academic Website\n\n\n\n\n\nOct 15, 2024\n\n\nDr. Gang He\n\n\n\n\n\n\n\n\n\n\n\n\nEvent item\n\n\n\n\n\n\nevent\n\npresentation\n\n\n\nAbout Event item.\n\n\n\n\n\nSep 3, 2024\n\n\nEvent\n\n\n\n\n\n\n\n\n\n\n\n\nDivulgação\n\n\n\n\n\n\nnews\n\n\n\nTexto para a newsletter da SBBE\n\n\n\n\n\nJun 24, 2024\n\n\nNews\n\n\n\n\n\n\n\n\n\n\n\n\nCan quantum-mechanical description of physical reality be considered complete?\n\n\nPhysical Review\n\n\n\npaper\n\n\n\nOne is thus led to conclude that the description of reality as given by a wave function is not complete.\n\n\n\n\n\nMay 15, 1935\n\n\nAlbert Einstein, Boris Podolsky, Nathan Rosen\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "Notes: * corresponding author; GS graduate student advisee; VS visiting scholar;  ESI Highly Cited Paper (top 1%);  ESI Hot Paper (top 0.1%)\nTotal citations as of January 2025:"
+    "text": "Notes: * corresponding author; GS graduate student advisee; VS visiting scholar;  ESI Highly Cited Paper (top 1%);  ESI Hot Paper (top 0.1%)"
   },
   {
     "objectID": "publications.html#selected-work",
@@ -30,14 +30,14 @@
   {
     "objectID": "posts/news-title/index.html",
     "href": "posts/news-title/index.html",
-    "title": "News item",
+    "title": "Divulgação",
     "section": "",
     "text": "About the news"
   },
   {
     "objectID": "posts/news-title/index.html#summary",
     "href": "posts/news-title/index.html#summary",
-    "title": "News item",
+    "title": "Divulgação",
     "section": "",
     "text": "About the news"
   },
@@ -105,39 +105,32 @@
     "text": "Location: ICB — Institute of Biological Sciences, Room E3-250 — UFMG, Pampulha Campus."
   },
   {
-    "objectID": "contact.html#location-and-schedule",
-    "href": "contact.html#location-and-schedule",
-    "title": "Contact",
-    "section": "",
-    "text": "Location: ICB — Institute of Biological Sciences, Room E3-250 — UFMG, Pampulha Campus."
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "M³",
     "section": "",
-    "text": "Lab\n  \n  \n    \n     Uprofile\n  \n  \n    \n     E-mail\n  \n  \n    \n     LinkedIn\n  \n  \n    \n     YouTube\n  \n  \n      ORCID\n  \n  \n      Web of Science\n  \n  \n      Scopus\n  \n  \n      Google Scholar\n  \n\n  \n  \nThe M³ Lab (Macroevolution, Macroecology and Methods) is a research group based at the Institute of Biological Sciences of the Federal University of Minas Gerais (UFMG), Brazil.\nWe investigate the patterns and processes underlying biodiversity across spatial and temporal scales. Our research integrates macroecology, macroevolution and biogeography with quantitative methods to understand how biodiversity originates, is distributed and changes through time.\nWe are particularly interested in:\n\nMacroevolution and diversification: understanding how speciation, extinction and dispersal shape biodiversity through deep time.\nBiogeography and endemism: exploring how geographic and evolutionary processes shape species distributions and regional biodiversity.\nQuantitative methods: developing statistical methods, computational tools and analytical approaches to investigate biodiversity patterns.\n\nWe combine phylogenetic comparative methods, biodiversity databases and fossil records to address questions in ecology and evolution."
+    "text": "GitHub\n  \n  \n    \n     Lattes\n  \n  \n    \n     E-mail\n  \n  \n      ORCID\n  \n  \n      Google Scholar\n  \n\n  \n  \nThe M³ Lab (Macroevolution, Macroecology and Methods) is a research group based at the Institute of Biological Sciences of the Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil.\nWe investigate the patterns and processes underlying biodiversity across spatial and temporal scales. Our research integrates macroecology, macroevolution and biogeography with quantitative methods to understand how biodiversity originates, is distributed and changes through time.\nWe are particularly interested in:\n\nMacroevolution and diversification: understanding how speciation, extinction and dispersal shape biodiversity through deep time.\nBiogeography and endemism: exploring how geographic and evolutionary processes shape species distributions and regional biodiversity.\nQuantitative methods: developing statistical methods, computational tools and analytical approaches to investigate biodiversity patterns.\n\nWe combine phylogenetic comparative methods, biodiversity databases and fossil records to address questions in ecology and evolution."
   },
   {
     "objectID": "index.html#recent-posts",
     "href": "index.html#recent-posts",
     "title": "M³",
     "section": "Recent Posts",
-    "text": "Recent Posts\nCheck out the latest  Papers ,  News ,  Events , and  More »\n\n\n\n\n\n\n\n\n\n\nQuarto Academic Website Examples and Tips\n\n\n\nOct 15, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nEvent item\n\n\n\nSep 3, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nNews item\n\n\n\nJun 24, 2024\n\n\n\n\n\n\nNo matching items\n\n\nAll Posts »"
+    "text": "Recent Posts\nCheck out the latest  Papers ,  News ,  Events , and  More »\n\n\n\n\n\n\n\n\n\n\nQuarto Academic Website Examples and Tips\n\n\n\nOct 15, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nEvent item\n\n\n\nSep 3, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nDivulgação\n\n\n\nJun 24, 2024\n\n\n\n\n\n\nNo matching items\n\n\nAll Posts »"
   },
   {
     "objectID": "people.html",
     "href": "people.html",
     "title": "People",
     "section": "",
-    "text": "PhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nPI\n\n\n\n\n\nNo matching items"
+    "text": "Masters Student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nResearch Technician\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate student\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrincipal Investigator\n\n\nGabriel is an ecologist interested in macroevolution, macroecology, biogeography, and quantitative methods. His research investigates the processes underlying biodiversity patterns across space and time.\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "people.html#team",
     "href": "people.html#team",
     "title": "People",
     "section": "",
-    "text": "PhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nPI\n\n\n\n\n\nNo matching items"
+    "text": "Masters Student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nResearch Technician\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate student\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrincipal Investigator\n\n\nGabriel is an ecologist interested in macroevolution, macroecology, biogeography, and quantitative methods. His research investigates the processes underlying biodiversity patterns across space and time.\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "people.html#alumni",

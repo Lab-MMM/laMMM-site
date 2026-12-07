@@ -1,8 +1,9 @@
     - path: https://drganghe.github.io/quarto-academic-website-template
-      image: "/files/profiles/profile7.JPG"
-      title: "PI Name"
+      image: "/files/profiles/GabrielNakamura2.jpg"
+      title: "Gabriel Nakamura"
+      description: "Gabriel is an ecologist interested in macroevolution, macroecology, biogeography, and quantitative methods. His research investigates the processes underlying biodiversity patterns across space and time."
       lastname: "Website"
 #      author: 
-      subtitle: "PI"
+      subtitle: "Principal Investigator"
 #      date: "2024-03-12"
-      categories: [Director] 
+      categories: [PI] 

@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-subtitle: "Funded projects"
+subtitle: ""
 page-layout: full
 listing: 
 - id: projects

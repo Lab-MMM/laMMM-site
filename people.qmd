@@ -9,18 +9,20 @@ listing:  #an example of listing external links
 - id: lab-member
   sort: "lastname asc"
   type: grid
-  fields: [image, title, subtitle]
-  grid-item-align: center
+  fields: [image, title, subtitle, description]
+  grid-item-align: left
   grid-columns: 4
   image-height: 200px
+  max-description-length: 300
   categories: true
 #  sort-ui: true
 #  filter-ui: true
   contents: 
     - /people/pi.yml  # Use individual files here as you may use each person at different occasions such as events, news.
-    - /people/phd-student.yml
-    - /people/masters-student.yml
-    - /people/undergraduate-student.yml
+    - /people/carol_malheiros.yml
+    - /people/mateus_augusto.yml
+    - /people/cesar_fernandes.yml
+    - /people/lourdes_guadalupe.yml
 
 - id: lab-alumni
   sort: 
