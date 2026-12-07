@@ -8,7 +8,7 @@ project:
 website:
   title: "M³"
   description: "Laboratory of Macroecology, Macroevolution and Methods"
-  site-url: "https://LaMMM.github.io/"
+  site-url: "https://lab-mmm.github.io/laMMM-site/"
 
   navbar:
     background: light

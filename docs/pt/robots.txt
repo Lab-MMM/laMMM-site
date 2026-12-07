@@ -1,1 +1,1 @@
-Sitemap: https://LaMMM.github.io/pt/sitemap.xml
+Sitemap: https://lab-mmm.github.io/laMMM-site/pt/sitemap.xml
