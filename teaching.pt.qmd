@@ -1,0 +1,45 @@
+---
+title: "Ensino"
+subtitle: "Aqui você encontra algumas das disciplinas e dos materiais didáticos que utilizo em meus cursos."
+title-block-banner: false
+---
+
+Mantenho a maior parte dos materiais didáticos utilizados nas minhas disciplinas nesta [organização do GitHub](https://github.com/Disciplinas-GN).
+
+## Ciência aberta e reprodutibilidade computacional
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-2}
+![](files/images/placeholder1.jpg)
+
+:::
+
+::: {.g-col-12 .g-col-md-10}
+
+[Segundo semestre de 2026](https://lab-mmm.github.io/Disciplina_Reprodutibilidade_Computacional_Ciencia_Aberta/about.html), &nbsp; [Segundo semestre de 2024](https://gabrielnakamura.github.io/USP_reproducibility_BIE5798/) com Melina Souza
+
+Nesta disciplina, os estudantes são apresentados aos principais conceitos de ciência aberta, bem como a ferramentas e técnicas para o desenvolvimento de projetos de pesquisa reprodutíveis.
+
+:::
+
+:::
+
+## Fundamentos de programação para Ciências Biológicas
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-2}
+![](files/images/placeholder2.JPG)
+
+:::
+
+::: {.g-col-12 .g-col-md-10}
+
+[Primeiro semestre de 2026](https://disciplinas-gn.github.io/Disciplina_UFMG_FundamentosProgramacao/)
+
+A disciplina apresenta aos estudantes conceitos fundamentais de programação e ferramentas computacionais aplicadas às Ciências Biológicas. Por meio de exercícios práticos, os estudantes aprendem a desenvolver algoritmos, trabalhar com estruturas de dados, escrever funções e implementar soluções computacionais básicas para problemas biológicos.
+
+:::
+
+:::

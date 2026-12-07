@@ -1,0 +1,9 @@
+- path: https://drganghe.github.io/quarto-academic-website-template
+  image: "/files/profiles/GabrielNakamura2.jpg"
+  title: "Gabriel Nakamura"
+  description: "Gabriel é ecólogo e tem interesse em macroevolução, macroecologia, biogeografia e métodos quantitativos. Sua pesquisa investiga os processos que determinam os padrões de biodiversidade no espaço e no tempo."
+  lastname: "Website"
+# author:
+  subtitle: "Pesquisador responsável"
+# date: "2024-03-12"
+  categories: [PI]

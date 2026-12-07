@@ -11,6 +11,9 @@ website:
   site-url: "https://lab-mmm.github.io/laMMM-site/"
 
   navbar:
+    logo: "files/images/lab_logo_pt.png"
+    logo-alt: "M³ Laboratory logo"
+    logo-href: "/laMMM-site/"
     background: light
     left:
       - text: Home

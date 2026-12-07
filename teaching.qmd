@@ -4,6 +4,7 @@ subtitle: "Here you can find some of the classes and teaching materials I use in
 title-block-banner: false
 ---
 
+I keep most of my educational resources used in classes in [this GitHub organization](https://github.com/Disciplinas-GN)
 
 ## Open science and computational reproducibility
 
