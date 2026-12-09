@@ -1,9 +1,9 @@
     - path: https://drganghe.github.io/quarto-academic-website-template
-      image: "/files/profiles/profile5.JPG"
+      image: "/files/profiles/profile_plant_cerrado.jpg"
       title: "César Fernandes"
       lastname: "Fernandes"
 #      author: 
-      subtitle: "Research Technician"
+      subtitle: "Research Technician - INCT EECBio"
 #      date: "2024-03-12"
       categories: [Undergraduate Student] 
       started: "2026"

@@ -4,9 +4,9 @@ subtitle: "Aqui você encontra algumas das disciplinas e dos materiais didático
 title-block-banner: false
 ---
 
-Mantenho a maior parte dos materiais didáticos utilizados nas minhas disciplinas nesta [organização do GitHub](https://github.com/Disciplinas-GN).
+Mantenho a maior parte dos materiais didáticos utilizados nas minhas disciplinas neste repositório do [GitHub](https://github.com/Disciplinas-GN).
 
-## Ciência aberta e reprodutibilidade computacional
+## Ciência aberta e reprodutibilidade computacional - Formação transversal ICB UFMG
 
 ::: {.grid}
 
@@ -25,7 +25,7 @@ Nesta disciplina, os estudantes são apresentados aos principais conceitos de ci
 
 :::
 
-## Fundamentos de programação para Ciências Biológicas
+## Fundamentos de programação para Ciências Biológicas - Graduação UFMG
 
 ::: {.grid}
 

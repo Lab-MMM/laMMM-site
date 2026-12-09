@@ -1,7 +1,7 @@
     - path: https://drganghe.github.io/quarto-academic-website-template
       image: "/files/profiles/GabrielNakamura2.jpg"
       title: "Gabriel Nakamura"
-      description: "Gabriel is an ecologist interested in macroevolution, macroecology, biogeography, and quantitative methods. His research investigates the processes underlying biodiversity patterns across space and time."
+      description: "Gabriel is interested in macroevolution, macroecology, biogeography, and quantitative methods. His research investigates the processes underlying biodiversity patterns across space and time."
       lastname: "Website"
 #      author: 
       subtitle: "Principal Investigator"

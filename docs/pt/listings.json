@@ -5,6 +5,8 @@
   },
   {
     "listing": "/index.html",
-    "items": []
+    "items": [
+      "/posts/event-title/index.html"
+    ]
   }
 ]

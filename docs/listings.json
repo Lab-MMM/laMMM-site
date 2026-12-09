@@ -2,8 +2,9 @@
   {
     "listing": "/posts.html",
     "items": [
-      "/posts/event-title/index.html",
+      "/posts/news2-title/index.html",
       "/posts/news-title/index.html",
+      "/posts/event-title/index.html",
       "/posts/paper-title/index.html"
     ]
   },
@@ -18,8 +19,9 @@
   {
     "listing": "/index.html",
     "items": [
-      "/posts/event-title/index.html",
+      "/posts/news2-title/index.html",
       "/posts/news-title/index.html",
+      "/posts/event-title/index.html",
       "/posts/paper-title/index.html"
     ]
   },

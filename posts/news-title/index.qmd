@@ -1,19 +1,18 @@
 ---
-title: "Divulgação"
+title: "Outreach"
 description: "Texto para a newsletter da SBBE"
-author: "News"
-date: "2024-06-24"
+author: "Gabriel Nakamura"
+date: "2026-12-08"
 categories: [news]
-image: "/files/images/placeholder3.JPG"
+image: "/files/images/relogio_gn.JPG"
 #css: /custom.css
 #draft: true
 ---
 
-
-## Summary
-
-About the news
+Link para texto da [SBBE](https://www.even3.com.br/revista/newsletter-da-sociedade-brasileira-de-biologia-evolutiva-6-759047/)
 
 <!--Include social share buttons-->
 
 {{< include /files/includes/_socialshare.qmd >}}
+
+## 

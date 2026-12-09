@@ -4,7 +4,7 @@
     "href": "posts.html",
     "title": "What’s New & Updated",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nQuarto Academic Website Examples and Tips\n\n\n\n\n\n\nnews\n\n\n\nExamples and tips for Quarto Academic Website\n\n\n\n\n\nOct 15, 2024\n\n\nDr. Gang He\n\n\n\n\n\n\n\n\n\n\n\n\nEvent item\n\n\n\n\n\n\nevent\n\npresentation\n\n\n\nAbout Event item.\n\n\n\n\n\nSep 3, 2024\n\n\nEvent\n\n\n\n\n\n\n\n\n\n\n\n\nDivulgação\n\n\n\n\n\n\nnews\n\n\n\nTexto para a newsletter da SBBE\n\n\n\n\n\nJun 24, 2024\n\n\nNews\n\n\n\n\n\n\n\n\n\n\n\n\nCan quantum-mechanical description of physical reality be considered complete?\n\n\nPhysical Review\n\n\n\npaper\n\n\n\nOne is thus led to conclude that the description of reality as given by a wave function is not complete.\n\n\n\n\n\nMay 15, 1935\n\n\nAlbert Einstein, Boris Podolsky, Nathan Rosen\n\n\n\n\n\nNo matching items"
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nOur lab website is live!\n\n\n\n\n\n\nnews\n\nwebsite\n\n\n\nThe M³ Lab website is now online.\n\n\n\n\n\nDec 8, 2026\n\n\nM³ Lab\n\n\n\n\n\n\n\n\n\n\n\n\nOutreach\n\n\n\n\n\n\nnews\n\n\n\nTexto para a newsletter da SBBE\n\n\n\n\n\nDec 8, 2026\n\n\nGabriel Nakamura\n\n\n\n\n\n\n\n\n\n\n\n\nQuarto Academic Website Examples and Tips\n\n\n\n\n\n\nnews\n\n\n\nExamples and tips for Quarto Academic Website\n\n\n\n\n\nOct 15, 2024\n\n\nDr. Gang He\n\n\n\n\n\n\n\n\n\n\n\n\nEvent item\n\n\n\n\n\n\nevent\n\npresentation\n\n\n\nAbout Event item.\n\n\n\n\n\nSep 3, 2024\n\n\nEvent\n\n\n\n\n\n\n\n\n\n\n\n\nCan quantum-mechanical description of physical reality be considered complete?\n\n\nPhysical Review\n\n\n\npaper\n\n\n\nOne is thus led to conclude that the description of reality as given by a wave function is not complete.\n\n\n\n\n\nMay 15, 1935\n\n\nAlbert Einstein, Boris Podolsky, Nathan Rosen\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "publications.html",
@@ -30,51 +30,23 @@
   {
     "objectID": "posts/news-title/index.html",
     "href": "posts/news-title/index.html",
-    "title": "Divulgação",
+    "title": "Outreach",
     "section": "",
-    "text": "About the news"
+    "text": "Link para texto da SBBE"
   },
   {
-    "objectID": "posts/news-title/index.html#summary",
-    "href": "posts/news-title/index.html#summary",
-    "title": "Divulgação",
+    "objectID": "posts/news2-title/index.html",
+    "href": "posts/news2-title/index.html",
+    "title": "Our lab website is live!",
     "section": "",
-    "text": "About the news"
+    "text": "The M³ Lab website is now live! Visit our website to learn more about our research, team, publications, teaching activities, and resources.\nWe look forward to sharing our work with you!\nVisit the M³ Lab website"
   },
   {
-    "objectID": "posts/paper-title/index.html#abstract",
-    "href": "posts/paper-title/index.html#abstract",
-    "title": "Can quantum-mechanical description of physical reality be considered complete?",
-    "section": "Abstract",
-    "text": "Abstract\nIn a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete."
-  },
-  {
-    "objectID": "posts/paper-title/index.html#links",
-    "href": "posts/paper-title/index.html#links",
-    "title": "Can quantum-mechanical description of physical reality be considered complete?",
-    "section": "Links",
-    "text": "Links\nPublished paper"
-  },
-  {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
     "section": "",
-    "text": "I keep most of my educational resources used in classes in this GitHub organization"
-  },
-  {
-    "objectID": "teaching.html#open-science-and-computational-reproducibility",
-    "href": "teaching.html#open-science-and-computational-reproducibility",
-    "title": "Teaching",
-    "section": "Open science and computational reproducibility",
-    "text": "Open science and computational reproducibility\n\n\n\n\n\nFall 2026,   Fall 2024 with Melina Souza\nIn this course, students are introduced to key concepts of open science, as well as tools and techniques for developing reproducible research projects."
-  },
-  {
-    "objectID": "teaching.html#principles-of-programming-for-biological-sciences",
-    "href": "teaching.html#principles-of-programming-for-biological-sciences",
-    "title": "Teaching",
-    "section": "Principles of programming for biological sciences",
-    "text": "Principles of programming for biological sciences\n\n\n\n\n\nSpring 2026, &nbsp\nThe course introduces students to fundamental programming concepts and computational tools for biological sciences. Through practical exercises, students learn to develop algorithms, work with data structures, write functions, and implement basic programming solutions to biological problems."
+    "text": "Location: ICB — Institute of Biological Sciences, Room E3-250 — UFMG, Pampulha Campus."
   },
   {
     "objectID": "pub-listing.html",
@@ -98,11 +70,39 @@
     "text": "Peer-reviewed Journal Papers\n\n\n\nRapid Cost Decrease of Renewables and Storage Accelerates the Decarbonization of China's Power System He, Gang*, Jiang Lin*, Froylan Sifuentes, Xu Liu, Nikit Abhyankar, and Amol Phadke* May 15, 2020\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('MjAyMA=='); return false;\"&gt;2020&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('c2VsZWN0ZWQ='); return false;\"&gt;selected&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('cGVlci1yZXZpZXdlZA=='); return false;\"&gt;peer-reviewed&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('aGlnaGx5LWNpdGVk'); return false;\"&gt;highly-cited&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('bmF0dXJlLXNlcmllcw=='); return false;\"&gt;nature-series&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('cG93ZXItc3lzdGVt'); return false;\"&gt;power-system&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('c3dpdGNoLWNoaW5h'); return false;\"&gt;switch-china&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('c29sYXI='); return false;\"&gt;solar&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('d2luZA=='); return false;\"&gt;wind&lt;/span&gt;\n\n&lt;span class=\"listing-category\"\n      onclick=\"window.quartoListingCategory('c3RvcmFnZQ=='); return false;\"&gt;storage&lt;/span&gt;\n\n\nHe, Gang*, Jiang Lin*, Froylan Sifuentes, Xu Liu, Nikit Abhyankar, and Amol Phadke*. 2020. Rapid Cost Decrease of Renewables and Storage Accelerates the Decarbonization of China's Power System. Nature Communications 11(1): 2486. doi: 10.1038/s41467-020-16184-x. \n\n\n PDF  GitHub  Supplemental  \n\n\nCoverage: SBU News | LBL News | Carbon Brief Headline | InsideClimateNews | E&E News/ClimateWire | Forbes | Nature News\n\n\nInvited presentation: Asia Pacific Energy Research Centre (APERC) Annual Conference 2020 | Beijing Institute of Technology | Dartmouth College | Harvard Kennedy School Growth Lab\n\n\n\n\nNo matching items\n\nPublications – M³ Publications – M³ Publications – M³ M³ Laboratory of Macroecology, Macroevolution and Methods Laboratory of Macroecology, Macroevolution and Methods"
   },
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
     "section": "",
-    "text": "Location: ICB — Institute of Biological Sciences, Room E3-250 — UFMG, Pampulha Campus."
+    "text": "I keep most of my educational resources used in classes in this GitHub organization"
+  },
+  {
+    "objectID": "teaching.html#open-science-and-computational-reproducibility",
+    "href": "teaching.html#open-science-and-computational-reproducibility",
+    "title": "Teaching",
+    "section": "Open science and computational reproducibility",
+    "text": "Open science and computational reproducibility\n\n\n\n\n\nFall 2026,   Fall 2024 with Melina Souza\nIn this course, students are introduced to key concepts of open science, as well as tools and techniques for developing reproducible research projects."
+  },
+  {
+    "objectID": "teaching.html#principles-of-programming-for-biological-sciences",
+    "href": "teaching.html#principles-of-programming-for-biological-sciences",
+    "title": "Teaching",
+    "section": "Principles of programming for biological sciences",
+    "text": "Principles of programming for biological sciences\n\n\n\n\n\nSpring 2026, &nbsp\nThe course introduces students to fundamental programming concepts and computational tools for biological sciences. Through practical exercises, students learn to develop algorithms, work with data structures, write functions, and implement basic programming solutions to biological problems."
+  },
+  {
+    "objectID": "posts/paper-title/index.html#abstract",
+    "href": "posts/paper-title/index.html#abstract",
+    "title": "Can quantum-mechanical description of physical reality be considered complete?",
+    "section": "Abstract",
+    "text": "Abstract\nIn a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete."
+  },
+  {
+    "objectID": "posts/paper-title/index.html#links",
+    "href": "posts/paper-title/index.html#links",
+    "title": "Can quantum-mechanical description of physical reality be considered complete?",
+    "section": "Links",
+    "text": "Links\nPublished paper"
   },
   {
     "objectID": "index.html",
@@ -116,21 +116,21 @@
     "href": "index.html#recent-posts",
     "title": "M³",
     "section": "Recent Posts",
-    "text": "Recent Posts\nCheck out the latest  Papers ,  News ,  Events , and  More »\n\n\n\n\n\n\n\n\n\n\nQuarto Academic Website Examples and Tips\n\n\n\nOct 15, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nEvent item\n\n\n\nSep 3, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nDivulgação\n\n\n\nJun 24, 2024\n\n\n\n\n\n\nNo matching items\n\n\nAll Posts »"
+    "text": "Recent Posts\nCheck out the latest  Papers ,  News ,  Events , and  More »\n\n\n\n\n\n\n\n\n\n\nOur lab website is live!\n\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nOutreach\n\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nQuarto Academic Website Examples and Tips\n\n\n\nOct 15, 2024\n\n\n\n\n\n\nNo matching items\n\n\nAll Posts »"
   },
   {
     "objectID": "people.html",
     "href": "people.html",
     "title": "People",
     "section": "",
-    "text": "Masters Student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nResearch Technician\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate student\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrincipal Investigator\n\n\nGabriel is an ecologist interested in macroevolution, macroecology, biogeography, and quantitative methods. His research investigates the processes underlying biodiversity patterns across space and time.\n\n\n\n\n\nNo matching items"
+    "text": "Masters Student - UFMG\n\n\nMinha atuação no laboratório está voltado a compreender como processos históricos e evolutivos influenciam os padrões de distribuição da biodiversidade. Meu projeto de pesquisa busca investigar o papel histórico do Cerrado na distribuição da biodiversidade de espécies florestais e de ambientes…\n\n\n\n\n\n\n\n\n\n\n\n\n\nResearch Technician - INCT EECBio\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrincipal Investigator\n\n\nGabriel is interested in macroevolution, macroecology, biogeography, and quantitative methods. His research investigates the processes underlying biodiversity patterns across space and time.\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "people.html#team",
     "href": "people.html#team",
     "title": "People",
     "section": "",
-    "text": "Masters Student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nResearch Technician\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate student\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrincipal Investigator\n\n\nGabriel is an ecologist interested in macroevolution, macroecology, biogeography, and quantitative methods. His research investigates the processes underlying biodiversity patterns across space and time.\n\n\n\n\n\nNo matching items"
+    "text": "Masters Student - UFMG\n\n\nMinha atuação no laboratório está voltado a compreender como processos históricos e evolutivos influenciam os padrões de distribuição da biodiversidade. Meu projeto de pesquisa busca investigar o papel histórico do Cerrado na distribuição da biodiversidade de espécies florestais e de ambientes…\n\n\n\n\n\n\n\n\n\n\n\n\n\nResearch Technician - INCT EECBio\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrincipal Investigator\n\n\nGabriel is interested in macroevolution, macroecology, biogeography, and quantitative methods. His research investigates the processes underlying biodiversity patterns across space and time.\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "people.html#alumni",

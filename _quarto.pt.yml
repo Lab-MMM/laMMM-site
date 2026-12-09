@@ -1,0 +1,77 @@
+
+project:
+  type: website
+  output-dir: docs
+  pre-render:
+    - python3 xlsx_to_yml.py
+
+website:
+  title: "M³"
+  description: "Laboratório de Macroecologia, Macroevolução e Métodos"
+  site-url: "https://lab-mmm.github.io/laMMM-site/"
+
+  navbar:
+    logo: "files/images/lab_logo_pt.png"
+    logo-alt: "Logotipo do Laboratório M³"
+    logo-href: "/laMMM-site/"
+    background: light
+    left:
+      - text: Início
+        href: index.qmd
+
+      - text: Pesquisa
+        menu:
+          - text: Áreas de pesquisa
+            href: research.pt.qmd
+          - text: Projetos
+            href: projects.pt.qmd
+
+      - text: Equipe
+        href: people.pt.qmd
+
+      - text: Publicações
+        href: pub-listing.pt.qmd
+
+      - text: Ensino
+        href: teaching.pt.qmd
+
+      - text: Blog
+        href: posts.pt.qmd
+
+      - text: Recursos
+        href: resources.pt.qmd
+
+      - text: Contato
+        href: contact.pt.qmd
+
+    right:
+      - icon: github
+        href: https://github.com/LAMMM
+
+  search:
+    location: navbar
+    type: overlay
+
+  page-footer:
+    left: "M³ | UFMG"
+    right: "Macroevolução · Macroecologia · Métodos"
+
+  page-navigation: true
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles-light.scss]
+      dark: [cosmo, styles-dark.scss]
+    css:
+      - styles.css
+      - custom.css
+    respect-user-color-scheme: true
+    toc: true
+    code-copy: true
+    code-link: true
+
+title-pt: "M³"
+description-pt: "Laboratório de Macroecologia, Macroevolução e Métodos"
+
+lang: pt-BR

@@ -1,6 +1,7 @@
     - path: https://drganghe.github.io/quarto-academic-website-template
-      image: "/files/profiles/profile3.JPG"
+      image: "/files/profiles/mateus_augusto.JPEG"
       title: "Mateus Augusto"
+      description: "Minha atuação no laboratório está voltado a compreender como processos históricos e evolutivos influenciam os padrões de distribuição da biodiversidade. Meu projeto de pesquisa busca investigar o papel histórico do Cerrado na distribuição da biodiversidade de espécies florestais e de ambientes abertos, procurando compreender como eventos de dispersão, especiação e extinções influenciaram os padrões de distribuição das espécies nesses ambientes."
       lastname: "Augusto"
 #      author: 
       subtitle: "Masters Student - UFMG"

@@ -10,7 +10,73 @@
 <atom:link href="https://lab-mmm.github.io/laMMM-site/posts.xml" rel="self" type="application/rss+xml"/>
 <description>Laboratory of Macroecology, Macroevolution and Methods</description>
 <generator>quarto-1.7.32</generator>
-<lastBuildDate>Tue, 15 Oct 2024 03:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 03:00:00 GMT</lastBuildDate>
+<item>
+  <title>Our lab website is live!</title>
+  <dc:creator>M³ Lab</dc:creator>
+  <link>https://lab-mmm.github.io/laMMM-site/posts/news2-title/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>The <strong>M³ Lab website is now live!</strong> Visit our website to learn more about our research, team, publications, teaching activities, and resources.</p>
+<p>We look forward to sharing our work with you!</p>
+<p><a href="https://lab-mmm.github.io/laMMM-site/">Visit the M³ Lab website</a></p>
+<!--Include social share buttons-->
+<!-- 
+AddToAny check more: https://www.addtoany.com/buttons/for/website 
+Using includes will make edits easier, will only need to add or remove button here if needed.
+https://quarto.org/docs/authoring/includes.html
+-->
+<div class="a2a_kit a2a_kit_size_32 a2a_default_style">
+<p><a class="a2a_dd" href="https://www.addtoany.com/share"></a> <a class="a2a_button_linkedin"></a> <a class="a2a_button_bluesky"></a> <a class="a2a_button_facebook"></a> <a class="a2a_button_copy_link"></a> <a class="a2a_button_email"></a></p>
+</div>
+<script async="" src="https://static.addtoany.com/menu/page.js"></script>
+
+
+
+ ]]></description>
+  <category>news</category>
+  <category>website</category>
+  <guid>https://lab-mmm.github.io/laMMM-site/posts/news2-title/</guid>
+  <pubDate>Tue, 08 Dec 2026 03:00:00 GMT</pubDate>
+  <media:content url="https://lab-mmm.github.io/laMMM-site/files/images/lab_logo_pt.png" medium="image" type="image/png" height="159" width="144"/>
+</item>
+<item>
+  <title>Outreach</title>
+  <dc:creator>Gabriel Nakamura</dc:creator>
+  <link>https://lab-mmm.github.io/laMMM-site/posts/news-title/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Link para texto da <a href="https://www.even3.com.br/revista/newsletter-da-sociedade-brasileira-de-biologia-evolutiva-6-759047/">SBBE</a></p>
+<!--Include social share buttons-->
+<!-- 
+AddToAny check more: https://www.addtoany.com/buttons/for/website 
+Using includes will make edits easier, will only need to add or remove button here if needed.
+https://quarto.org/docs/authoring/includes.html
+-->
+<div class="a2a_kit a2a_kit_size_32 a2a_default_style">
+<p><a class="a2a_dd" href="https://www.addtoany.com/share"></a> <a class="a2a_button_linkedin"></a> <a class="a2a_button_bluesky"></a> <a class="a2a_button_facebook"></a> <a class="a2a_button_copy_link"></a> <a class="a2a_button_email"></a></p>
+</div>
+<script async="" src="https://static.addtoany.com/menu/page.js"></script>
+<section id="section" class="level2">
+<h2 class="anchored" data-anchor-id="section"></h2>
+
+
+</section>
+
+ ]]></description>
+  <category>news</category>
+  <guid>https://lab-mmm.github.io/laMMM-site/posts/news-title/</guid>
+  <pubDate>Tue, 08 Dec 2026 03:00:00 GMT</pubDate>
+  <media:content url="https://lab-mmm.github.io/laMMM-site/files/images/relogio_gn.JPG" medium="image"/>
+</item>
 <item>
   <title>Quarto Academic Website Examples and Tips</title>
   <link>https://lab-mmm.github.io/laMMM-site/</link>
@@ -50,39 +116,6 @@ https://quarto.org/docs/authoring/includes.html
   <guid>https://lab-mmm.github.io/laMMM-site/posts/event-title/</guid>
   <pubDate>Tue, 03 Sep 2024 03:00:00 GMT</pubDate>
   <media:content url="https://lab-mmm.github.io/laMMM-site/files/images/placeholder2.JPG" medium="image"/>
-</item>
-<item>
-  <title>Divulgação</title>
-  <dc:creator>News </dc:creator>
-  <link>https://lab-mmm.github.io/laMMM-site/posts/news-title/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="summary" class="level2">
-<h2 class="anchored" data-anchor-id="summary">Summary</h2>
-<p>About the news</p>
-<!--Include social share buttons-->
-<!-- 
-AddToAny check more: https://www.addtoany.com/buttons/for/website 
-Using includes will make edits easier, will only need to add or remove button here if needed.
-https://quarto.org/docs/authoring/includes.html
--->
-<div class="a2a_kit a2a_kit_size_32 a2a_default_style">
-<p><a class="a2a_dd" href="https://www.addtoany.com/share"></a> <a class="a2a_button_linkedin"></a> <a class="a2a_button_bluesky"></a> <a class="a2a_button_facebook"></a> <a class="a2a_button_copy_link"></a> <a class="a2a_button_email"></a></p>
-</div>
-<script async="" src="https://static.addtoany.com/menu/page.js"></script>
-
-
-</section>
-
- ]]></description>
-  <category>news</category>
-  <guid>https://lab-mmm.github.io/laMMM-site/posts/news-title/</guid>
-  <pubDate>Mon, 24 Jun 2024 03:00:00 GMT</pubDate>
-  <media:content url="https://lab-mmm.github.io/laMMM-site/files/images/placeholder3.JPG" medium="image"/>
 </item>
 <item>
   <title>Can quantum-mechanical description of physical reality be considered complete?</title>

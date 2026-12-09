@@ -1,9 +1,9 @@
     - path: https://drganghe.github.io/quarto-academic-website-template
-      image: "/files/profiles/profile5.JPG"
+      image: "/files/profiles/profile_plant_cerrado2.jpg"
       title: "Lourdes Guadalupe"
       lastname: "Guadalupe"
 #      author: 
-      subtitle: "Undergraduate student"
+      subtitle: "Undergraduate student - UFMG"
 #      date: "2024-03-12"
       categories: [Undergraduate Student] 
       started: "2026"

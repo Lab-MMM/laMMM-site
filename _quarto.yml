@@ -32,6 +32,9 @@ website:
       - text: Publications
         href: pub-listing.qmd
 
+      - text: Teaching
+        href: teaching.qmd
+      
       - text: Blog
         href: posts.qmd
 

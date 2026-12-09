@@ -1,0 +1,18 @@
+---
+title: "Our lab website is live!"
+description: "The M³ Lab website is now online."
+author: "M³ Lab"
+date: "2026-12-08"
+categories: [news, website]
+image: "/files/images/lab_logo_pt.png"
+---
+
+The **M³ Lab website is now live!** Visit our website to learn more about our research, team, publications, teaching activities, and resources.
+
+We look forward to sharing our work with you!
+
+[Visit the M³ Lab website](https://lab-mmm.github.io/laMMM-site/)
+
+<!--Include social share buttons-->
+
+{{< include /files/includes/_socialshare.qmd >}}
