@@ -1,0 +1,23 @@
+website:
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        menu:
+          - text: Research areas
+            href: research.qmd
+          - text: Projects
+            href: projects.qmd
+      - text: People
+        href: people.qmd
+      - text: Publications
+        href: pub-listing.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Blog
+        href: posts.qmd
+      - text: Resources
+        href: resources.qmd
+      - text: Contact
+        href: contact.qmd

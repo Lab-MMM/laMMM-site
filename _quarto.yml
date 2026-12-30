@@ -1,4 +1,3 @@
-
 project:
   type: website
   output-dir: docs
@@ -15,35 +14,6 @@ website:
     logo-alt: "M³ Laboratory logo"
     logo-href: "/laMMM-site/"
     background: light
-    left:
-      - text: Home
-        href: index.qmd
-
-      - text: Research
-        menu:
-          - text: Research areas
-            href: research.qmd
-          - text: Projects
-            href: projects.qmd
-
-      - text: People
-        href: people.qmd
-
-      - text: Publications
-        href: pub-listing.qmd
-
-      - text: Teaching
-        href: teaching.qmd
-      
-      - text: Blog
-        href: posts.qmd
-
-      - text: Resources
-        href: resources.qmd
-
-      - text: Contact
-        href: contact.qmd
-
     right:
       - icon: github
         href: https://github.com/LAMMM
@@ -80,8 +50,5 @@ babelquarto:
       text: "English"
   mainlanguage: "en"
   languages: ["pt"]
-
-title-pt: "M³"
-description-pt: "Laboratório de Macroecologia, Macroevolução e Métodos"
 
 lang: en
