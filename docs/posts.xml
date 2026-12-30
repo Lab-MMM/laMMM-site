@@ -118,6 +118,27 @@ https://quarto.org/docs/authoring/includes.html
   <media:content url="https://lab-mmm.github.io/laMMM-site/files/images/placeholder2.JPG" medium="image"/>
 </item>
 <item>
+  <title>Event item</title>
+  <dc:creator>Event </dc:creator>
+  <link>https://lab-mmm.github.io/laMMM-site/posts/event-title/index.pt.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><a href="https://drganghe.github.io/quarto-academic-website-template/"><img src="https://lab-mmm.github.io/laMMM-site/files/images/placeholder2.JPG" class="img-fluid" style="width:90.0%"></a></p>
+
+
+
+ ]]></description>
+  <category>event</category>
+  <category>presentation</category>
+  <guid>https://lab-mmm.github.io/laMMM-site/posts/event-title/index.pt.html</guid>
+  <pubDate>Tue, 03 Sep 2024 03:00:00 GMT</pubDate>
+  <media:content url="https://lab-mmm.github.io/laMMM-site/files/images/placeholder2.JPG" medium="image"/>
+</item>
+<item>
   <title>Can quantum-mechanical description of physical reality be considered complete?</title>
   <dc:creator>Albert Einstein</dc:creator>
   <dc:creator>Boris Podolsky</dc:creator>

@@ -1,10 +1,11 @@
     - path: https://drganghe.github.io/quarto-academic-website-template
-      image: "/files/profiles/profile_plant_cerrado.jpg"
+      image: "/files/profiles/cesar_fernandes.jpeg"
       title: "César Fernandes"
+      description: "I’m a biologist with a master’s degree in Biology (Ecology) from the National Institute for Amazonian Research (INPA). I have experience in community ecology, amphibian field surveys, and quantitative biodiversity analysis. At the lab, I’m interested in how species are distributed and why some are found only in certain regions. I’m currently using occurrence records for birds, mammals, and squamates to map endemism in Brazil. I’d like to combine these maps with phylogenetic trees to explore how evolutionary history has shaped present-day patterns of endemism. Apart from that, I love birdwatching, going to the gym, and trying out new recipes in the kitchen."
       lastname: "Fernandes"
 #      author: 
-      subtitle: "Research Technician - INCT EECBio"
+      subtitle: "Research assistant - INCT EECBio"
 #      date: "2024-03-12"
-      categories: [Undergraduate Student] 
+      categories: [Research assistant] 
       started: "2026"
       ended: ""

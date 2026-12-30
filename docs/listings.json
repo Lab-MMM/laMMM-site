@@ -5,6 +5,7 @@
       "/posts/news2-title/index.html",
       "/posts/news-title/index.html",
       "/posts/event-title/index.html",
+      "/posts/event-title/index.pt.html",
       "/posts/paper-title/index.html"
     ]
   },
@@ -17,16 +18,31 @@
     "items": []
   },
   {
+    "listing": "/people.pt.html",
+    "items": []
+  },
+  {
     "listing": "/index.html",
     "items": [
       "/posts/news2-title/index.html",
       "/posts/news-title/index.html",
       "/posts/event-title/index.html",
+      "/posts/event-title/index.pt.html",
       "/posts/paper-title/index.html"
     ]
   },
   {
     "listing": "/people.html",
     "items": []
+  },
+  {
+    "listing": "/index.pt.html",
+    "items": [
+      "/posts/news2-title/index.html",
+      "/posts/news-title/index.html",
+      "/posts/event-title/index.html",
+      "/posts/event-title/index.pt.html",
+      "/posts/paper-title/index.html"
+    ]
   }
 ]

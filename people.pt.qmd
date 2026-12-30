@@ -18,7 +18,7 @@ listing:
 #  sort-ui: true
 #  filter-ui: true
   contents:
-    - /people/pi.yml
+    - /people/pi.pt.yml
     - /people/carol_malheiros.yml
     - /people/mateus_augusto.yml
     - /people/cesar_fernandes.yml
@@ -60,7 +60,3 @@ format:
 :::{#lab-member}
 :::
 
-## Ex-integrantes
-
-:::{#lab-alumni}
-:::
