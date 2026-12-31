@@ -1,0 +1,11 @@
+    - path: https://drganghe.github.io/quarto-academic-website-template
+      image: "/files/profiles/carol_malheiros.jpeg"
+      title: "Caroline Malheiros"
+      description: "Sou professora da educação básica formada em Ciências Biológicas pela PUC Minas. No meu tempo livre gosto de desenhar, jogar videogames, ler e ouvir música (principalmente meu grupo favorito Stray Kids!). Estou no mestrado e pesquiso como a riqueza local de espécies e ocupação prévia de habitats influencia a diversificação in situ
+      lastname: "Malheiros"
+#      author: 
+      subtitle: "Masters Student - UFMG"
+#      date: "2024-03-12"
+      categories: [Masters Student] 
+      started: "2025"
+      ended: ""

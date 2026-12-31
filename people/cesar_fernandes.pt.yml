@@ -1,0 +1,11 @@
+    - path: https://drganghe.github.io/quarto-academic-website-template
+      image: "/files/profiles/cesar_fernandes.jpeg"
+      title: "César Fernandes"
+      description: "Sou biólogo, com mestrado em Biologia (Ecologia) pelo Instituto Nacional de Pesquisas da Amazônia (INPA). Tenho experiência em ecologia de comunidades, inventários de anfíbios em campo e análises quantitativas da biodiversidade. No laboratório, tenho interesse em compreender como as espécies se distribuem e por que algumas ocorrem apenas em determinadas regiões. Atualmente, utilizo registros de ocorrência de aves, mamíferos e répteis escamados para mapear o endemismo no Brasil. Pretendo integrar esses mapas a árvores filogenéticas para investigar como a história evolutiva moldou os padrões atuais de endemismo. Além disso, adoro observar aves, ir à academia e experimentar novas receitas na cozinha."
+      lastname: "Fernandes"
+#      author: 
+      subtitle: "Research assistant - INCT EECBio"
+#      date: "2024-03-12"
+      categories: [Research assistant] 
+      started: "2026"
+      ended: ""
