@@ -1,0 +1,9 @@
+---
+title: "Publicações"
+description-meta: "Publicações do Laboratório M³"
+title-block-banner: false
+toc: true
+css: pub-listing.css
+---
+
+{{< include /files/includes/_publications.md >}}

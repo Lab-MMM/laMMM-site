@@ -1,0 +1,21 @@
+name: Update publications
+on:
+  schedule:
+    - cron: "0 9 * * 1"   # Mondays, 09:00 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 fetch_publications.py
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          title: "Update publications"
+          commit-message: "Update publications"
+          branch: auto-publications

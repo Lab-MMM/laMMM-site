@@ -1,0 +1,3 @@
+# One ORCID iD per line; text after # is ignored. Example:
+# 0000-0000-0000-0000  # Member name
+0000-0002-5144-5312  # Gabriel Nakamura 
