@@ -1,38 +1,38 @@
 [
   {
-    "objectID": "people.html",
-    "href": "people.html",
-    "title": "Integrantes",
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Recursos",
     "section": "",
-    "text": "Masters Student - UFMG\n\n\nMinha atuação no laboratório está voltado a compreender como processos históricos e evolutivos influenciam os padrões de distribuição da biodiversidade. Meu projeto de pesquisa busca investigar o papel histórico do Cerrado na distribuição da biodiversidade de espécies florestais e de ambientes…\n\n\n\n\n\n\n\n\n\n\n\n\n\nResearch assistant - INCT EECBio\n\n\nI’m a biologist with a master’s degree in Biology (Ecology) from the National Institute for Amazonian Research (INPA). I have experience in community ecology, amphibian field surveys, and quantitative biodiversity analysis. At the lab, I’m interested in how species are distributed and why some are…\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student - UFMG\n\n\nI am a primary and secondary school teacher with a degree in Biological Sciences from PUC Minas. In my free time, I enjoy drawing, playing video games, reading, and listening to music (especially my favorite group, Stray Kids!). I am currently pursuing a master’s degree, where I investigate how…\n\n\n\n\n\n\n\n\n\n\n\n\n\nPesquisador responsável\n\n\nGabriel tem interesse em macroevolução, macroecologia, biogeografia e métodos quantitativos. Sua pesquisa investiga os processos que geram e mantém os padrões de biodiversidade no espaço e no tempo.\n\n\n\n\n\nNenhum item correspondente"
+    "text": "Aqui você pode encontrar alguns pacotes em R desenvolvidos por mim (responsável pela criação e manutenção) e outros em que colaboro (indicando o criador e responsável pela manutenção do pacote).\n\n\n\n\n\nInvestigue como a diversificação e a dispersão histórica moldam a biodiversidade de assembleias e regiões biogeográficas.\nDocumentação · GitHub\n\n\n\n\n\n\nVerifique nomes de espécies e construa filogenias de peixes de nadadeiras raiadas a partir de uma lista de espécies ou matriz de comunidade.\nDocumentação · GitHub\n\n\n\n\n\n\nClassifique registros de ocorrência pela confiabilidade da identificação da espécie, além de filtrá-los e revisá-los.\nCriado e mantido por Arthur V. Rodrigues - Universidade de Helsinki\nDocumentação · GitHub\n\n\n\n\n\n\nCorte árvores filogenéticas em qualquer profundidade evolutiva e explore como os padrões de biodiversidade se acumularam ao longo do tempo.\nCriado e mantido por Matheus Lima Araujo - Swiss Federal Research Institute\nDocumentação · GitHub"
   },
   {
-    "objectID": "people.html#equipe",
-    "href": "people.html#equipe",
-    "title": "Integrantes",
+    "objectID": "resources.html#pacotes-r",
+    "href": "resources.html#pacotes-r",
+    "title": "Recursos",
     "section": "",
-    "text": "Masters Student - UFMG\n\n\nMinha atuação no laboratório está voltado a compreender como processos históricos e evolutivos influenciam os padrões de distribuição da biodiversidade. Meu projeto de pesquisa busca investigar o papel histórico do Cerrado na distribuição da biodiversidade de espécies florestais e de ambientes…\n\n\n\n\n\n\n\n\n\n\n\n\n\nResearch assistant - INCT EECBio\n\n\nI’m a biologist with a master’s degree in Biology (Ecology) from the National Institute for Amazonian Research (INPA). I have experience in community ecology, amphibian field surveys, and quantitative biodiversity analysis. At the lab, I’m interested in how species are distributed and why some are…\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student - UFMG\n\n\nI am a primary and secondary school teacher with a degree in Biological Sciences from PUC Minas. In my free time, I enjoy drawing, playing video games, reading, and listening to music (especially my favorite group, Stray Kids!). I am currently pursuing a master’s degree, where I investigate how…\n\n\n\n\n\n\n\n\n\n\n\n\n\nPesquisador responsável\n\n\nGabriel tem interesse em macroevolução, macroecologia, biogeografia e métodos quantitativos. Sua pesquisa investiga os processos que geram e mantém os padrões de biodiversidade no espaço e no tempo.\n\n\n\n\n\nNenhum item correspondente"
+    "text": "Aqui você pode encontrar alguns pacotes em R desenvolvidos por mim (responsável pela criação e manutenção) e outros em que colaboro (indicando o criador e responsável pela manutenção do pacote).\n\n\n\n\n\nInvestigue como a diversificação e a dispersão histórica moldam a biodiversidade de assembleias e regiões biogeográficas.\nDocumentação · GitHub\n\n\n\n\n\n\nVerifique nomes de espécies e construa filogenias de peixes de nadadeiras raiadas a partir de uma lista de espécies ou matriz de comunidade.\nDocumentação · GitHub\n\n\n\n\n\n\nClassifique registros de ocorrência pela confiabilidade da identificação da espécie, além de filtrá-los e revisá-los.\nCriado e mantido por Arthur V. Rodrigues - Universidade de Helsinki\nDocumentação · GitHub\n\n\n\n\n\n\nCorte árvores filogenéticas em qualquer profundidade evolutiva e explore como os padrões de biodiversidade se acumularam ao longo do tempo.\nCriado e mantido por Matheus Lima Araujo - Swiss Federal Research Institute\nDocumentação · GitHub"
   },
   {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Ensino",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "M³",
     "section": "",
-    "text": "Mantenho a maior parte dos materiais didáticos utilizados nas minhas disciplinas neste repositório do GitHub."
+    "text": "GitHub\n  \n  \n    \n     Lattes\n  \n  \n    \n     E-mail\n  \n  \n      ORCID\n  \n  \n      Google Scholar\n  \n\n  \n  \nO Laboratório M³ (Macroevolução, Macroecologia e Métodos) é um grupo de pesquisa sediado no Instituto de Ciências Biológicas da Universidade Federal de Minas Gerais (UFMG), em Belo Horizonte, Brasil.\nInvestigamos os padrões e processos que estruturam a biodiversidade em diferentes escalas espaciais e temporais. Nossa pesquisa integra macroecologia, macroevolução e biogeografia a métodos quantitativos para compreender como a biodiversidade se origina, se distribui e se transforma ao longo do tempo.\nTemos interesse especial nos seguintes temas:\n\nMacroevolução e diversificação: compreender como os processos de especiação, extinção e dispersão moldam a biodiversidade ao longo do tempo geológico.\nBiogeografia e endemismo: investigar como processos geográficos e evolutivos moldam a distribuição das espécies e a biodiversidade regional.\nMétodos quantitativos: desenvolver métodos estatísticos, ferramentas computacionais e abordagens analíticas para investigar padrões de biodiversidade.\n\nCombinamos métodos comparativos filogenéticos, bancos de dados de biodiversidade e registros fósseis para investigar questões em ecologia e evolução."
   },
   {
-    "objectID": "teaching.html#ciência-aberta-e-reprodutibilidade-computacional---formação-transversal-icb-ufmg",
-    "href": "teaching.html#ciência-aberta-e-reprodutibilidade-computacional---formação-transversal-icb-ufmg",
-    "title": "Ensino",
-    "section": "Ciência aberta e reprodutibilidade computacional - Formação transversal ICB UFMG",
-    "text": "Ciência aberta e reprodutibilidade computacional - Formação transversal ICB UFMG\n\n\n\n\n\nSegundo semestre de 2026,   Segundo semestre de 2024 com Melina Souza\nNesta disciplina, os estudantes são apresentados aos principais conceitos de ciência aberta, bem como a ferramentas e técnicas para o desenvolvimento de projetos de pesquisa reprodutíveis."
+    "objectID": "index.html#publicações-recentes",
+    "href": "index.html#publicações-recentes",
+    "title": "M³",
+    "section": "Publicações recentes",
+    "text": "Publicações recentes\nConfira nossas últimas Publicações, Notícias, Eventos e Mais »\n\n\n\n\n\n\n\n\n\n\nQuarto Academic Website Examples and Tips\n\n\n\n15 de out. de 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nEvent item\n\n\n\n3 de set. de 2024\n\n\n\n\n\n\nNenhum item correspondente\n\n\nTodas as postagens »"
   },
   {
-    "objectID": "teaching.html#fundamentos-de-programação-para-ciências-biológicas---graduação-ufmg",
-    "href": "teaching.html#fundamentos-de-programação-para-ciências-biológicas---graduação-ufmg",
-    "title": "Ensino",
-    "section": "Fundamentos de programação para Ciências Biológicas - Graduação UFMG",
-    "text": "Fundamentos de programação para Ciências Biológicas - Graduação UFMG\n\n\n\n\n\nPrimeiro semestre de 2026\nA disciplina apresenta aos estudantes conceitos fundamentais de programação e ferramentas computacionais aplicadas às Ciências Biológicas. Por meio de exercícios práticos, os estudantes aprendem a desenvolver algoritmos, trabalhar com estruturas de dados, escrever funções e implementar soluções computacionais básicas para problemas biológicos."
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contato",
+    "section": "",
+    "text": "Localização: ICB — Instituto de Ciências Biológicas, Sala E3-250 — UFMG, Campus Pampulha."
   },
   {
     "objectID": "pub-listing.html",
@@ -105,24 +105,38 @@
     "text": "2017\n\nGabriel Nakamura, Wagner Vicentin, Yzél Rondon Súarez. Functional and phylogenetic dimensions are more important than the taxonomic dimension for capturing variation in stream fish communities. Austral Ecology, 43(1), 2–12. doi:10.1111/aec.12529"
   },
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contato",
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Ensino",
     "section": "",
-    "text": "Localização: ICB — Instituto de Ciências Biológicas, Sala E3-250 — UFMG, Campus Pampulha."
+    "text": "Mantenho a maior parte dos materiais didáticos utilizados nas minhas disciplinas neste repositório do GitHub."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "M³",
-    "section": "",
-    "text": "GitHub\n  \n  \n    \n     Lattes\n  \n  \n    \n     E-mail\n  \n  \n      ORCID\n  \n  \n      Google Scholar\n  \n\n  \n  \nO Laboratório M³ (Macroevolução, Macroecologia e Métodos) é um grupo de pesquisa sediado no Instituto de Ciências Biológicas da Universidade Federal de Minas Gerais (UFMG), em Belo Horizonte, Brasil.\nInvestigamos os padrões e processos que estruturam a biodiversidade em diferentes escalas espaciais e temporais. Nossa pesquisa integra macroecologia, macroevolução e biogeografia a métodos quantitativos para compreender como a biodiversidade se origina, se distribui e se transforma ao longo do tempo.\nTemos interesse especial nos seguintes temas:\n\nMacroevolução e diversificação: compreender como os processos de especiação, extinção e dispersão moldam a biodiversidade ao longo do tempo geológico.\nBiogeografia e endemismo: investigar como processos geográficos e evolutivos moldam a distribuição das espécies e a biodiversidade regional.\nMétodos quantitativos: desenvolver métodos estatísticos, ferramentas computacionais e abordagens analíticas para investigar padrões de biodiversidade.\n\nCombinamos métodos comparativos filogenéticos, bancos de dados de biodiversidade e registros fósseis para investigar questões em ecologia e evolução."
+    "objectID": "teaching.html#ciência-aberta-e-reprodutibilidade-computacional---formação-transversal-icb-ufmg",
+    "href": "teaching.html#ciência-aberta-e-reprodutibilidade-computacional---formação-transversal-icb-ufmg",
+    "title": "Ensino",
+    "section": "Ciência aberta e reprodutibilidade computacional - Formação transversal ICB UFMG",
+    "text": "Ciência aberta e reprodutibilidade computacional - Formação transversal ICB UFMG\n\n\n\n\n\nSegundo semestre de 2026,   Segundo semestre de 2024 com Melina Souza\nNesta disciplina, os estudantes são apresentados aos principais conceitos de ciência aberta, bem como a ferramentas e técnicas para o desenvolvimento de projetos de pesquisa reprodutíveis."
   },
   {
-    "objectID": "index.html#publicações-recentes",
-    "href": "index.html#publicações-recentes",
-    "title": "M³",
-    "section": "Publicações recentes",
-    "text": "Publicações recentes\nConfira nossas últimas Publicações, Notícias, Eventos e Mais »\n\n\n\n\n\n\n\n\n\n\nQuarto Academic Website Examples and Tips\n\n\n\n15 de out. de 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nEvent item\n\n\n\n3 de set. de 2024\n\n\n\n\n\n\nNenhum item correspondente\n\n\nTodas as postagens »"
+    "objectID": "teaching.html#fundamentos-de-programação-para-ciências-biológicas---graduação-ufmg",
+    "href": "teaching.html#fundamentos-de-programação-para-ciências-biológicas---graduação-ufmg",
+    "title": "Ensino",
+    "section": "Fundamentos de programação para Ciências Biológicas - Graduação UFMG",
+    "text": "Fundamentos de programação para Ciências Biológicas - Graduação UFMG\n\n\n\n\n\nPrimeiro semestre de 2026\nA disciplina apresenta aos estudantes conceitos fundamentais de programação e ferramentas computacionais aplicadas às Ciências Biológicas. Por meio de exercícios práticos, os estudantes aprendem a desenvolver algoritmos, trabalhar com estruturas de dados, escrever funções e implementar soluções computacionais básicas para problemas biológicos."
+  },
+  {
+    "objectID": "people.html",
+    "href": "people.html",
+    "title": "Integrantes",
+    "section": "",
+    "text": "Masters Student - UFMG\n\n\nMinha atuação no laboratório está voltado a compreender como processos históricos e evolutivos influenciam os padrões de distribuição da biodiversidade. Meu projeto de pesquisa busca investigar o papel histórico do Cerrado na distribuição da biodiversidade de espécies florestais e de ambientes…\n\n\n\n\n\n\n\n\n\n\n\n\n\nResearch assistant - INCT EECBio\n\n\nI’m a biologist with a master’s degree in Biology (Ecology) from the National Institute for Amazonian Research (INPA). I have experience in community ecology, amphibian field surveys, and quantitative biodiversity analysis. At the lab, I’m interested in how species are distributed and why some are…\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student - UFMG\n\n\nI am a primary and secondary school teacher with a degree in Biological Sciences from PUC Minas. In my free time, I enjoy drawing, playing video games, reading, and listening to music (especially my favorite group, Stray Kids!). I am currently pursuing a master’s degree, where I investigate how…\n\n\n\n\n\n\n\n\n\n\n\n\n\nPesquisador responsável\n\n\nGabriel tem interesse em macroevolução, macroecologia, biogeografia e métodos quantitativos. Sua pesquisa investiga os processos que geram e mantém os padrões de biodiversidade no espaço e no tempo.\n\n\n\n\n\nNenhum item correspondente"
+  },
+  {
+    "objectID": "people.html#equipe",
+    "href": "people.html#equipe",
+    "title": "Integrantes",
+    "section": "",
+    "text": "Masters Student - UFMG\n\n\nMinha atuação no laboratório está voltado a compreender como processos históricos e evolutivos influenciam os padrões de distribuição da biodiversidade. Meu projeto de pesquisa busca investigar o papel histórico do Cerrado na distribuição da biodiversidade de espécies florestais e de ambientes…\n\n\n\n\n\n\n\n\n\n\n\n\n\nResearch assistant - INCT EECBio\n\n\nI’m a biologist with a master’s degree in Biology (Ecology) from the National Institute for Amazonian Research (INPA). I have experience in community ecology, amphibian field surveys, and quantitative biodiversity analysis. At the lab, I’m interested in how species are distributed and why some are…\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate student - UFMG\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student - UFMG\n\n\nI am a primary and secondary school teacher with a degree in Biological Sciences from PUC Minas. In my free time, I enjoy drawing, playing video games, reading, and listening to music (especially my favorite group, Stray Kids!). I am currently pursuing a master’s degree, where I investigate how…\n\n\n\n\n\n\n\n\n\n\n\n\n\nPesquisador responsável\n\n\nGabriel tem interesse em macroevolução, macroecologia, biogeografia e métodos quantitativos. Sua pesquisa investiga os processos que geram e mantém os padrões de biodiversidade no espaço e no tempo.\n\n\n\n\n\nNenhum item correspondente"
   }
 ]

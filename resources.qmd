@@ -1,0 +1,63 @@
+---
+title: "Resources"
+title-block-banner: false
+css: resources.css
+---
+
+## R packages
+
+:::: {.packages}
+
+::: {.package}
+[![](https://gabrielnakamura.github.io/Herodotools/reference/figures/logo_herodotools.png){fig-alt="Logo of Herodotools"}](https://gabrielnakamura.github.io/Herodotools/)
+
+::: {.package-text}
+### Herodotools {.unnumbered}
+
+Investigate how diversification and historical dispersal shape the biodiversity of assemblages and biogeographical regions.
+
+[Documentation](https://gabrielnakamura.github.io/Herodotools/) · [GitHub](https://github.com/GabrielNakamura/Herodotools)
+:::
+:::
+
+::: {.package}
+[![](https://gabrielnakamura.github.io/FishPhyloMaker/reference/figures/Logo_FishPhyloMaker.png){fig-alt="Logo of FishPhyloMaker"}](https://gabrielnakamura.github.io/FishPhyloMaker/)
+
+::: {.package-text}
+### FishPhyloMaker {.unnumbered}
+
+Check fish species names and build phylogenies for ray-finned fishes from a species list or community matrix.
+
+[Documentation](https://gabrielnakamura.github.io/FishPhyloMaker/) · [GitHub](https://github.com/GabrielNakamura/FishPhyloMaker)
+:::
+:::
+
+::: {.package}
+[![](https://avrodrigues.github.io/naturaList/reference/figures/logo_naturaList_2.png){fig-alt="Logo of naturaList"}](https://avrodrigues.github.io/naturaList/)
+
+::: {.package-text}
+### naturaList {.unnumbered}
+
+Classify species occurrence records by how reliable their identification is, and filter and review them.
+
+**Creator and maintainer: [Arthur V. Rodrigues](https://avrodrigues.github.io/) - University of Helsinki
+
+[Documentation](https://avrodrigues.github.io/naturaList/) · [GitHub](https://github.com/avrodrigues/naturaList)
+:::
+:::
+
+::: {.package}
+[![](https://araujomat.github.io/treesliceR/reference/figures/treesliceR_logo.png){fig-alt="Logo of treesliceR"}](https://araujomat.github.io/treesliceR/)
+
+::: {.package-text}
+### treesliceR {.unnumbered}
+
+Slice phylogenetic trees at any evolutionary depth and explore how biodiversity patterns accumulated through time.
+
+**Creator and maintainer: [Matheus Lima Araújo](https://scholar.google.com.br/citations?user=lx_buUAAAAAJ&hl=en) - Swiss Federal Research Institute**
+
+[Documentation](https://araujomat.github.io/treesliceR/) · [GitHub](https://github.com/AraujoMat/treesliceR)
+:::
+:::
+
+::::

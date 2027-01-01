@@ -1,0 +1,65 @@
+---
+title: "Recursos"
+title-block-banner: false
+css: resources.css
+---
+
+## Pacotes R
+
+Aqui você pode encontrar alguns pacotes em [R](https://www.r-project.org/) desenvolvidos por mim (responsável pela criação e manutenção) e outros em que colaboro (indicando o criador e responsável pela manutenção do pacote).
+
+:::: {.packages}
+
+::: {.package}
+[![](https://gabrielnakamura.github.io/Herodotools/reference/figures/logo_herodotools.png){fig-alt="Logotipo do Herodotools"}](https://gabrielnakamura.github.io/Herodotools/)
+
+::: {.package-text}
+### Herodotools {.unnumbered}
+
+Investigue como a diversificação e a dispersão histórica moldam a biodiversidade de assembleias e regiões biogeográficas.
+
+[Documentação](https://gabrielnakamura.github.io/Herodotools/) · [GitHub](https://github.com/GabrielNakamura/Herodotools)
+:::
+:::
+
+::: {.package}
+[![](https://gabrielnakamura.github.io/FishPhyloMaker/reference/figures/Logo_FishPhyloMaker.png){fig-alt="Logotipo do FishPhyloMaker"}](https://gabrielnakamura.github.io/FishPhyloMaker/)
+
+::: {.package-text}
+### FishPhyloMaker {.unnumbered}
+
+Verifique nomes de espécies e construa filogenias de peixes de nadadeiras raiadas a partir de uma lista de espécies ou matriz de comunidade.
+
+[Documentação](https://gabrielnakamura.github.io/FishPhyloMaker/) · [GitHub](https://github.com/GabrielNakamura/FishPhyloMaker)
+:::
+:::
+
+::: {.package}
+[![](https://avrodrigues.github.io/naturaList/reference/figures/logo_naturaList_2.png){fig-alt="Logotipo do naturaList"}](https://avrodrigues.github.io/naturaList/)
+
+::: {.package-text}
+### naturaList {.unnumbered}
+
+Classifique registros de ocorrência pela confiabilidade da identificação da espécie, além de filtrá-los e revisá-los.
+
+**Criado e mantido por [Arthur V. Rodrigues](https://avrodrigues.github.io/)** - Universidade de Helsinki
+
+[Documentação](https://avrodrigues.github.io/naturaList/) · [GitHub](https://github.com/avrodrigues/naturaList)
+:::
+:::
+
+::: {.package}
+[![](https://araujomat.github.io/treesliceR/reference/figures/treesliceR_logo.png){fig-alt="Logotipo do treesliceR"}](https://araujomat.github.io/treesliceR/)
+
+::: {.package-text}
+### treesliceR {.unnumbered}
+
+Corte árvores filogenéticas em qualquer profundidade evolutiva e explore como os padrões de biodiversidade se acumularam ao longo do tempo.
+
+**Criado e mantido por [Matheus Lima Araujo](https://scholar.google.com.br/citations?user=lx_buUAAAAAJ&hl=en)** - Swiss Federal Research Institute
+
+[Documentação](https://araujomat.github.io/treesliceR/) · [GitHub](https://github.com/AraujoMat/treesliceR)
+:::
+:::
+
+::::

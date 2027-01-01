@@ -1,75 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/pt/people.html</loc>
-    <lastmod>2026-12-31T18:35:51.660Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/pt/posts/event-title/index.html</loc>
-    <lastmod>2026-12-31T18:35:51.661Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/pt/teaching.html</loc>
-    <lastmod>2026-12-31T18:35:51.673Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/pt/pub-listing.html</loc>
-    <lastmod>2026-12-31T18:35:51.669Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/pt/contact.html</loc>
-    <lastmod>2026-12-31T18:35:51.546Z</lastmod>
+    <loc>https://lab-mmm.github.io/laMMM-site/pt/resources.html</loc>
+    <lastmod>2027-01-01T13:26:24.483Z</lastmod>
   </url>
   <url>
     <loc>https://lab-mmm.github.io/laMMM-site/pt/index.html</loc>
-    <lastmod>2026-12-31T18:35:51.654Z</lastmod>
+    <lastmod>2027-01-01T13:26:24.476Z</lastmod>
   </url>
   <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/posts.html</loc>
-    <lastmod>2026-12-31T18:35:36.629Z</lastmod>
+    <loc>https://lab-mmm.github.io/laMMM-site/pt/contact.html</loc>
+    <lastmod>2027-01-01T13:26:24.445Z</lastmod>
   </url>
   <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/publications.html</loc>
-    <lastmod>2026-12-31T18:35:36.631Z</lastmod>
+    <loc>https://lab-mmm.github.io/laMMM-site/pt/pub-listing.html</loc>
+    <lastmod>2027-01-01T13:26:24.482Z</lastmod>
   </url>
   <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/projects.html</loc>
-    <lastmod>2026-12-31T18:35:36.629Z</lastmod>
+    <loc>https://lab-mmm.github.io/laMMM-site/pt/teaching.html</loc>
+    <lastmod>2027-01-01T13:26:24.483Z</lastmod>
   </url>
   <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/posts/news-title/index.html</loc>
-    <lastmod>2026-12-31T18:35:36.624Z</lastmod>
+    <loc>https://lab-mmm.github.io/laMMM-site/pt/posts/event-title/index.html</loc>
+    <lastmod>2027-01-01T13:26:24.478Z</lastmod>
   </url>
   <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/posts/news2-title/index.html</loc>
-    <lastmod>2026-12-31T18:35:36.625Z</lastmod>
+    <loc>https://lab-mmm.github.io/laMMM-site/pt/people.html</loc>
+    <lastmod>2027-01-01T13:26:24.478Z</lastmod>
   </url>
   <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/contact.html</loc>
-    <lastmod>2026-12-31T18:35:36.545Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/pub-listing.html</loc>
-    <lastmod>2026-12-31T18:35:36.631Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/teaching.html</loc>
-    <lastmod>2026-12-31T18:35:36.634Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/posts/paper-title/index.html</loc>
-    <lastmod>2026-12-31T18:35:36.628Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/posts/event-title/index.html</loc>
-    <lastmod>2026-12-31T18:35:36.624Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lab-mmm.github.io/laMMM-site/index.html</loc>
-    <lastmod>2026-12-31T18:35:36.618Z</lastmod>
+    <loc>https://lab-mmm.github.io/laMMM-site/resources.html</loc>
+    <lastmod>2027-01-01T13:26:18.077Z</lastmod>
   </url>
   <url>
     <loc>https://lab-mmm.github.io/laMMM-site/people.html</loc>
-    <lastmod>2026-12-31T18:35:36.623Z</lastmod>
+    <lastmod>2027-01-01T13:26:18.069Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lab-mmm.github.io/laMMM-site/index.html</loc>
+    <lastmod>2027-01-01T13:26:18.062Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lab-mmm.github.io/laMMM-site/posts/event-title/index.html</loc>
+    <lastmod>2027-01-01T13:26:18.070Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lab-mmm.github.io/laMMM-site/posts/paper-title/index.html</loc>
+    <lastmod>2027-01-01T13:26:18.073Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lab-mmm.github.io/laMMM-site/teaching.html</loc>
+    <lastmod>2027-01-01T13:26:18.077Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lab-mmm.github.io/laMMM-site/pub-listing.html</loc>
+    <lastmod>2027-01-01T13:26:18.074Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lab-mmm.github.io/laMMM-site/contact.html</loc>
+    <lastmod>2027-01-01T13:26:18.047Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lab-mmm.github.io/laMMM-site/posts/news2-title/index.html</loc>
+    <lastmod>2027-01-01T13:26:18.070Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lab-mmm.github.io/laMMM-site/posts/news-title/index.html</loc>
+    <lastmod>2027-01-01T13:26:18.070Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lab-mmm.github.io/laMMM-site/projects.html</loc>
+    <lastmod>2027-01-01T13:26:18.073Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lab-mmm.github.io/laMMM-site/publications.html</loc>
+    <lastmod>2027-01-01T13:26:18.074Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lab-mmm.github.io/laMMM-site/posts.html</loc>
+    <lastmod>2027-01-01T13:26:18.073Z</lastmod>
   </url>
 </urlset>
