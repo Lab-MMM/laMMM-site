@@ -65,7 +65,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-subtitle','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-title','listing-description','listing-lastname','listing-subtitle','listing-categories','listing-started','listing-ended',{ data: ['index'] },{ data: ['categories'] }],
       
       searchColumns: ["listing-image","listing-title","listing-description","listing-lastname","listing-subtitle","listing-categories","listing-started","listing-ended"],
     };
@@ -138,6 +138,7 @@ window.Quarto = {
 };
 </script><link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="custom.css">
+<link rel="stylesheet" href="people-cards.css">
 </head>
 <body class="nav-fixed quarto-light">
 <script id="quarto-html-before-body" type="application/javascript">
@@ -314,9 +315,9 @@ window.Quarto = {
   </script><div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top"><nav class="navbar navbar-expand-lg " data-bs-theme="dark"><div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a href="./laMMM-site/pt/" class="navbar-brand navbar-brand-logo">
+    <a href="./laMMM-site/" class="navbar-brand navbar-brand-logo">
     <img src="./files/images/lab_logo_pt.png" alt="Logotipo do Laboratório M³" class="navbar-logo"></a>
-    <a class="navbar-brand" href="./laMMM-site/pt/">
+    <a class="navbar-brand" href="./laMMM-site/">
     <span class="navbar-title">M³</span>
     </a>
   </div>
@@ -391,7 +392,7 @@ window.Quarto = {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
     <h5 class="quarto-listing-category-title">Categorias</h5>
 <div class="quarto-listing-category category-default">
-<div class="category" data-category="">Tudo <span class="quarto-category-count">(8)</span>
+<div class="category" data-category="">Tudo <span class="quarto-category-count">(7)</span>
 </div>
 <div class="category" data-category="TWFzdGVycyUyMFN0dWRlbnQ=">Masters Student <span class="quarto-category-count">(3)</span>
 </div>
@@ -401,7 +402,7 @@ window.Quarto = {
 </div>
 <div class="category" data-category="UmVzZWFyY2glMjBhc3Npc3RhbnQ=">Research assistant <span class="quarto-category-count">(1)</span>
 </div>
-<div class="category" data-category="VW5kZXJncmFkdWF0ZSUyMFN0dWRlbnQ=">Undergraduate Student <span class="quarto-category-count">(2)</span>
+<div class="category" data-category="VW5kZXJncmFkdWF0ZSUyMFN0dWRlbnQ=">Undergraduate Student <span class="quarto-category-count">(1)</span>
 </div>
 </div>
 </div>
@@ -423,102 +424,41 @@ window.Quarto = {
 
 
 </header><section id="equipe" class="level2"><h2 class="anchored" data-anchor-id="equipe">Equipe</h2>
-<div id="listing-lab-member" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-4">
-<div class="g-col-1" data-index="0" data-categories="TWFzdGVycyUyMFN0dWRlbnQ=">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./files/profiles/mateus_augusto.JPEG" class="thumbnail-image card-img" style="height: 200px;"></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Mateus Augusto
-</h5>
-<div class="card-subtitle listing-subtitle">
-Masters Student - UFMG
+<div id="listing-lab-member" class="quarto-listing quarto-listing-container-custom">
+<div class="list people">
+<div class="person" data-index="0" data-categories="TWFzdGVycyUyMFN0dWRlbnQ=">
+<details><summary><p><img src="./files/profiles/mateus_augusto.JPEG" alt=""></p>
+<p><span class="person-name listing-title">Mateus Augusto</span></p>
+<p><span class="person-role listing-subtitle">Masters Student - UFMG</span></p>
+</summary><p>Minha atuação no laboratório está voltado a compreender como processos históricos e evolutivos influenciam os padrões de distribuição da biodiversidade. Meu projeto de pesquisa busca investigar o papel histórico do Cerrado na distribuição da biodiversidade de espécies florestais e de ambientes abertos, procurando compreender como eventos de dispersão, especiação e extinções influenciaram os padrões de distribuição das espécies nesses ambientes. Fora do ambiente acadêmico, gosto de jogar alguns jogos casuais e consumir conteúdo geek, além de aproveitar meu tempo livre com minha namorada e a prática de alguns esportes (preferencialmente basquete) e trilhas.</p>
+</details>
 </div>
-<div class="card-text listing-description delink">
-<p>Minha atuação no laboratório está voltado a compreender como processos históricos e evolutivos influenciam os padrões de distribuição da biodiversidade. Meu projeto de pesquisa busca investigar o papel histórico do Cerrado na distribuição da biodiversidade de espécies florestais e de ambientes…</p>
+<div class="person" data-index="1" data-categories="UmVzZWFyY2glMjBhc3Npc3RhbnQ=">
+<details><summary><p><img src="./files/profiles/cesar_fernandes.jpeg" alt=""></p>
+<p><span class="person-name listing-title">César Fernandes</span></p>
+<p><span class="person-role listing-subtitle">Research assistant - INCT EECBio</span></p>
+</summary><p>Sou biólogo, com mestrado em Biologia (Ecologia) pelo Instituto Nacional de Pesquisas da Amazônia (INPA). Tenho experiência em ecologia de comunidades, inventários de anfíbios em campo e análises quantitativas da biodiversidade. No laboratório, tenho interesse em compreender como as espécies se distribuem e por que algumas ocorrem apenas em determinadas regiões. Atualmente, utilizo registros de ocorrência de aves, mamíferos e répteis escamados para mapear o endemismo no Brasil. Pretendo integrar esses mapas a árvores filogenéticas para investigar como a história evolutiva moldou os padrões atuais de endemismo. Além disso, adoro observar aves, ir à academia e experimentar novas receitas na cozinha.</p>
+</details>
 </div>
+<div class="person" data-index="2" data-categories="TWFzdGVycyUyMFN0dWRlbnQ=">
+<details><summary><p><img src="./files/profiles/carol_malheiros.jpeg" alt=""></p>
+<p><span class="person-name listing-title">Caroline Malheiros</span></p>
+<p><span class="person-role listing-subtitle">Masters Student - UFMG</span></p>
+</summary><p>Sou professora da educação básica formada em Ciências Biológicas pela PUC Minas. No meu tempo livre gosto de desenhar, jogar videogames, ler e ouvir música (principalmente meu grupo favorito Stray Kids!). Estou no mestrado e pesquiso como a riqueza local de espécies e ocupação prévia de habitats influencia a diversificação in situ</p>
+</details>
 </div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="UmVzZWFyY2glMjBhc3Npc3RhbnQ=">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./files/profiles/cesar_fernandes.jpeg" class="thumbnail-image card-img" style="height: 200px;"></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-César Fernandes
-</h5>
-<div class="card-subtitle listing-subtitle">
-Research assistant - INCT EECBio
-</div>
-<div class="card-text listing-description delink">
-<p>I’m a biologist with a master’s degree in Biology (Ecology) from the National Institute for Amazonian Research (INPA). I have experience in community ecology, amphibian field surveys, and quantitative biodiversity analysis. At the lab, I’m interested in how species are distributed and why some are…</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="VW5kZXJncmFkdWF0ZSUyMFN0dWRlbnQ=">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./files/profiles/profile_plant_cerrado2.jpg" class="thumbnail-image card-img" style="height: 200px;"></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Lourdes Guadalupe
-</h5>
-<div class="card-subtitle listing-subtitle">
-Undergraduate student - UFMG
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="3" data-categories="TWFzdGVycyUyMFN0dWRlbnQ=">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./files/profiles/carol_malheiros.jpeg" class="thumbnail-image card-img" style="height: 200px;"></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Caroline Malheiros
-</h5>
-<div class="card-subtitle listing-subtitle">
-Masters Student - UFMG
-</div>
-<div class="card-text listing-description delink">
-<p>I am a primary and secondary school teacher with a degree in Biological Sciences from PUC Minas. In my free time, I enjoy drawing, playing video games, reading, and listening to music (especially my favorite group, Stray Kids!). I am currently pursuing a master’s degree, where I investigate how…</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="4" data-categories="UEk=">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./files/profiles/GabrielNakamura2.jpg" class="thumbnail-image card-img" style="height: 200px;"></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Gabriel Nakamura
-</h5>
-<div class="card-subtitle listing-subtitle">
-Pesquisador responsável
-</div>
-<div class="card-text listing-description delink">
-<p>Gabriel tem interesse em macroevolução, macroecologia, biogeografia e métodos quantitativos. Sua pesquisa investiga os processos que geram e mantém os padrões de biodiversidade no espaço e no tempo.</p>
-</div>
-</div>
-</div></a>
+<div class="person" data-index="3" data-categories="UEk=">
+<details><summary><p><img src="./files/profiles/GabrielNakamura2.jpg" alt=""></p>
+<p><span class="person-name listing-title">Gabriel Nakamura</span></p>
+<p><span class="person-role listing-subtitle">Pesquisador responsável</span></p>
+</summary><p>Gabriel tem interesse em macroevolução, macroecologia, biogeografia e métodos quantitativos. Sua pesquisa investiga os processos que geram e mantém os padrões de biodiversidade no espaço e no tempo.</p>
+</details>
 </div>
 </div>
 <div class="listing-no-matching d-none">Nenhum item correspondente</div>
 </div>
-
-
-
-</section><div class="quarto-listing quarto-listing-container-table" id="listing-lab-alumni">
+</section><section id="egressos" class="level2"><h2 class="anchored" data-anchor-id="egressos">Egressos</h2>
+<div id="listing-lab-alumni" class="quarto-listing quarto-listing-container-table">
 <div class="listing-actions-group">
    <div class="input-group input-group-sm quarto-listing-sort">
     <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
@@ -624,7 +564,11 @@ Pesquisador responsável
 </tbody>
 </table>
 <div class="listing-no-matching d-none">Nenhum item correspondente</div>
-</div></main><!-- /main --><script id="quarto-html-after-body" type="application/javascript">
+</div>
+
+
+
+</section></main><!-- /main --><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {

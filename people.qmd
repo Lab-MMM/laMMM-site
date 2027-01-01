@@ -1,52 +1,37 @@
 ---
+css: people-cards.css
 title: "People"
 subtitle: "Who we are"
-#image: files/group.jpeg
 page-layout: full
 date-format: "YYYY-MM"
-listing:  #an example of listing external links
-#  template: item-default-external.ejs
+listing:
 - id: lab-member
+  template: people-cards.ejs
   sort: "lastname asc"
-  type: grid
-  fields: [image, title, subtitle, description]
-  grid-item-align: left
-  grid-columns: 4
-  image-height: 200px
-  max-description-length: 300
   categories: true
-#  sort-ui: true
-#  filter-ui: true
-  contents: 
-    - /people/pi.yml  # Use individual files here as you may use each person at different occasions such as events, news.
+  contents:
+    - /people/pi.yml
     - /people/carol_malheiros.yml
     - /people/mateus_augusto.yml
     - /people/cesar_fernandes.yml
     - /people/lourdes_guadalupe.yml
 
 - id: lab-alumni
-  sort: 
+  sort:
     - "ended desc"
-    - "lastname asc"  
+    - "lastname asc"
   type: table
   fields: [image, title, subtitle, started, ended]
-  grid-item-align: center  
-  grid-columns: 4
   image-height: 25px
-  field-display-names: 
+  field-display-names:
       title: "Name"
       subtitle: "Role"
-      started: "Started"
-      ended: "Ended"
-#  categories: true
-#  sort-ui: true
-#  filter-ui: true
-  contents: 
+      started: "Start"
+      ended: "End"
+  contents:
     - /people/phd-alumni.yml
     - /people/masters-alumni.yml
     - /people/undergraduate-alumni.yml
-
- 
 
 page-navigation: false
 title-block-banner: false
@@ -57,15 +42,12 @@ format:
     link-external-newwindow: true
 ---
 
-
 ## Team
 
 :::{#lab-member}
 :::
 
-
 ## Alumni
 
 :::{#lab-alumni}
 :::
-

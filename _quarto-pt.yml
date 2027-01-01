@@ -2,7 +2,6 @@ website:
   description: "Laboratório de Macroecologia, Macroevolução e Métodos"
   navbar:
     logo-alt: "Logotipo do Laboratório M³"
-    logo-href: "/laMMM-site/pt/"
     left:
       - text: Início
         href: index.qmd

@@ -40,7 +40,7 @@ Check fish species names and build phylogenies for ray-finned fishes from a spec
 
 Classify species occurrence records by how reliable their identification is, and filter and review them.
 
-**Creator and maintainer: [Arthur V. Rodrigues](https://avrodrigues.github.io/) - University of Helsinki
+**Creator and maintainer: [Arthur V. Rodrigues](https://avrodrigues.github.io/) - University of Helsinki**
 
 [Documentation](https://avrodrigues.github.io/naturaList/) · [GitHub](https://github.com/avrodrigues/naturaList)
 :::

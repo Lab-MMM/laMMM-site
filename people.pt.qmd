@@ -1,28 +1,20 @@
 ---
+css: people-cards.css
 title: "Integrantes"
 subtitle: "Quem somos"
-#image: files/group.jpeg
 page-layout: full
 date-format: "YYYY-MM"
 listing:
-#  template: item-default-external.ejs
 - id: lab-member
+  template: people-cards.ejs
   sort: "lastname asc"
-  type: grid
-  fields: [image, title, subtitle, description]
-  grid-item-align: left
-  grid-columns: 4
-  image-height: 200px
-  max-description-length: 300
   categories: true
-#  sort-ui: true
-#  filter-ui: true
   contents:
     - /people/pi.pt.yml
-    - /people/carol_malheiros.yml
-    - /people/mateus_augusto.yml
-    - /people/cesar_fernandes.yml
-    - /people/lourdes_guadalupe.yml
+    - /people/carol_malheiros.pt.yml
+    - /people/mateus_augusto.pt.yml
+    - /people/cesar_fernandes.pt.yml
+    - /people/lourdes_guadalupe.pt.yml
 
 - id: lab-alumni
   sort:
@@ -30,17 +22,12 @@ listing:
     - "lastname asc"
   type: table
   fields: [image, title, subtitle, started, ended]
-  grid-item-align: center
-  grid-columns: 4
   image-height: 25px
   field-display-names:
       title: "Nome"
       subtitle: "Função"
       started: "Início"
       ended: "Término"
-#  categories: true
-#  sort-ui: true
-#  filter-ui: true
   contents:
     - /people/phd-alumni.yml
     - /people/masters-alumni.yml
@@ -60,3 +47,7 @@ format:
 :::{#lab-member}
 :::
 
+## Egressos
+
+:::{#lab-alumni}
+:::

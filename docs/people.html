@@ -65,7 +65,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-subtitle','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-title','listing-description','listing-lastname','listing-subtitle','listing-categories','listing-started','listing-ended',{ data: ['index'] },{ data: ['categories'] }],
       
       searchColumns: ["listing-image","listing-title","listing-description","listing-lastname","listing-subtitle","listing-categories","listing-started","listing-ended"],
     };
@@ -138,6 +138,7 @@ window.Quarto = {
 };
 </script><link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="custom.css">
+<link rel="stylesheet" href="people-cards.css">
 </head>
 <body class="nav-fixed quarto-light">
 <script id="quarto-html-before-body" type="application/javascript">
@@ -423,94 +424,41 @@ window.Quarto = {
 
 
 </header><section id="team" class="level2"><h2 class="anchored" data-anchor-id="team">Team</h2>
-<div id="listing-lab-member" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-4">
-<div class="g-col-1" data-index="0" data-categories="TWFzdGVycyUyMFN0dWRlbnQ=">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./files/profiles/mateus_augusto.JPEG" class="thumbnail-image card-img" style="height: 200px;"></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Mateus Augusto
-</h5>
-<div class="card-subtitle listing-subtitle">
-Masters Student - UFMG
+<div id="listing-lab-member" class="quarto-listing quarto-listing-container-custom">
+<div class="list people">
+<div class="person" data-index="0" data-categories="TWFzdGVycyUyMFN0dWRlbnQ=">
+<details><summary><p><img src="./files/profiles/mateus_augusto.JPEG" alt=""></p>
+<p><span class="person-name listing-title">Mateus Augusto</span></p>
+<p><span class="person-role listing-subtitle">Masters Student - UFMG</span></p>
+</summary><p>My work in the lab focuses on understanding how historical and evolutionary processes shape biodiversity distribution patterns. My research project investigates the historical role of the Cerrado in shaping the distribution of forest and open-habitat species, seeking to understand how dispersal, speciation, and extinction events have influenced species distribution patterns across these environments. Outside academia, I enjoy playing video games, exploring geek culture, spending time with my girlfriend, playing sports (especially basketball), and going hiking.</p>
+</details>
 </div>
-<div class="card-text listing-description delink">
-<p>Minha atuação no laboratório está voltado a compreender como processos históricos e evolutivos influenciam os padrões de distribuição da biodiversidade. Meu projeto de pesquisa busca investigar o papel histórico do Cerrado na distribuição da biodiversidade de espécies florestais e de ambientes…</p>
+<div class="person" data-index="1" data-categories="UmVzZWFyY2glMjBhc3Npc3RhbnQ=">
+<details><summary><p><img src="./files/profiles/cesar_fernandes.jpeg" alt=""></p>
+<p><span class="person-name listing-title">César Fernandes</span></p>
+<p><span class="person-role listing-subtitle">Research assistant - INCT EECBio</span></p>
+</summary><p>I’m a biologist with a master’s degree in Biology (Ecology) from the National Institute for Amazonian Research (INPA). I have experience in community ecology, amphibian field surveys, and quantitative biodiversity analysis. At the lab, I’m interested in how species are distributed and why some are found only in certain regions. I’m currently using occurrence records for birds, mammals, and squamates to map endemism in Brazil. I’d like to combine these maps with phylogenetic trees to explore how evolutionary history has shaped present-day patterns of endemism. Apart from that, I love birdwatching, going to the gym, and trying out new recipes in the kitchen.</p>
+</details>
 </div>
+<div class="person" data-index="2" data-categories="VW5kZXJncmFkdWF0ZSUyMFN0dWRlbnQ=">
+<details><summary><p><img src="./files/profiles/profile_plant_cerrado2.jpg" alt=""></p>
+<p><span class="person-name listing-title">Lourdes Guadalupe</span></p>
+<p><span class="person-role listing-subtitle">Undergraduate student - UFMG</span></p>
+</summary></details>
 </div>
-</div></a>
+<div class="person" data-index="3" data-categories="TWFzdGVycyUyMFN0dWRlbnQ=">
+<details><summary><p><img src="./files/profiles/carol_malheiros.jpeg" alt=""></p>
+<p><span class="person-name listing-title">Caroline Malheiros</span></p>
+<p><span class="person-role listing-subtitle">Masters Student - UFMG</span></p>
+</summary><p>I am a primary and secondary school teacher with a degree in Biological Sciences from PUC Minas. In my free time, I enjoy drawing, playing video games, reading, and listening to music (especially my favorite group, Stray Kids!). I am currently pursuing a master’s degree, where I investigate how species richness and the degree of habitat occupancy influence the post-colonization diversification of lineages.</p>
+</details>
 </div>
-<div class="g-col-1" data-index="1" data-categories="UmVzZWFyY2glMjBhc3Npc3RhbnQ=">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./files/profiles/cesar_fernandes.jpeg" class="thumbnail-image card-img" style="height: 200px;"></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-César Fernandes
-</h5>
-<div class="card-subtitle listing-subtitle">
-Research assistant - INCT EECBio
-</div>
-<div class="card-text listing-description delink">
-<p>I’m a biologist with a master’s degree in Biology (Ecology) from the National Institute for Amazonian Research (INPA). I have experience in community ecology, amphibian field surveys, and quantitative biodiversity analysis. At the lab, I’m interested in how species are distributed and why some are…</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="VW5kZXJncmFkdWF0ZSUyMFN0dWRlbnQ=">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./files/profiles/profile_plant_cerrado2.jpg" class="thumbnail-image card-img" style="height: 200px;"></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Lourdes Guadalupe
-</h5>
-<div class="card-subtitle listing-subtitle">
-Undergraduate student - UFMG
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="3" data-categories="TWFzdGVycyUyMFN0dWRlbnQ=">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./files/profiles/carol_malheiros.jpeg" class="thumbnail-image card-img" style="height: 200px;"></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Caroline Malheiros
-</h5>
-<div class="card-subtitle listing-subtitle">
-Masters Student - UFMG
-</div>
-<div class="card-text listing-description delink">
-<p>I am a primary and secondary school teacher with a degree in Biological Sciences from PUC Minas. In my free time, I enjoy drawing, playing video games, reading, and listening to music (especially my favorite group, Stray Kids!). I am currently pursuing a master’s degree, where I investigate how…</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="4" data-categories="UEk=">
-<a href="https://drganghe.github.io/quarto-academic-website-template" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./files/profiles/GabrielNakamura2.jpg" class="thumbnail-image card-img" style="height: 200px;"></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Gabriel Nakamura
-</h5>
-<div class="card-subtitle listing-subtitle">
-Principal Investigator
-</div>
-<div class="card-text listing-description delink">
-<p>Gabriel is interested in macroevolution, macroecology, biogeography, and quantitative methods. His research investigates the processes underlying biodiversity patterns across space and time.</p>
-</div>
-</div>
-</div></a>
+<div class="person" data-index="4" data-categories="UEk=">
+<details><summary><p><img src="./files/profiles/GabrielNakamura2.jpg" alt=""></p>
+<p><span class="person-name listing-title">Gabriel Nakamura</span></p>
+<p><span class="person-role listing-subtitle">Principal Investigator</span></p>
+</summary><p>Gabriel is interested in macroevolution, macroecology, biogeography, and quantitative methods. His research investigates the processes underlying biodiversity patterns across space and time.</p>
+</details>
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
@@ -530,10 +478,10 @@ Principal Investigator
         Role
       </option>
 <option value="listing-started" data-direction="asc">
-        Started
+        Start
       </option>
 <option value="listing-ended" data-direction="asc">
-        Ended
+        End
       </option></select>
 </div>
     <div class="input-group input-group-sm quarto-listing-filter">
@@ -556,11 +504,11 @@ Principal Investigator
 </th>
 
 <th>
-<a class="sort" data-sort="listing-started" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Started</a>
+<a class="sort" data-sort="listing-started" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Start</a>
 </th>
 
 <th>
-<a class="sort" data-sort="listing-ended" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Ended</a>
+<a class="sort" data-sort="listing-ended" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">End</a>
 </th>
 
 </tr></thead>

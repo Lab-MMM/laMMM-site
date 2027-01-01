@@ -42,7 +42,7 @@ Verifique nomes de espécies e construa filogenias de peixes de nadadeiras raiad
 
 Classifique registros de ocorrência pela confiabilidade da identificação da espécie, além de filtrá-los e revisá-los.
 
-**Criado e mantido por [Arthur V. Rodrigues](https://avrodrigues.github.io/)** - Universidade de Helsinki
+**Criado e mantido por [Arthur V. Rodrigues](https://avrodrigues.github.io/) - Universidade de Helsinki**
 
 [Documentação](https://avrodrigues.github.io/naturaList/) · [GitHub](https://github.com/avrodrigues/naturaList)
 :::
@@ -56,7 +56,7 @@ Classifique registros de ocorrência pela confiabilidade da identificação da e
 
 Corte árvores filogenéticas em qualquer profundidade evolutiva e explore como os padrões de biodiversidade se acumularam ao longo do tempo.
 
-**Criado e mantido por [Matheus Lima Araujo](https://scholar.google.com.br/citations?user=lx_buUAAAAAJ&hl=en)** - Swiss Federal Research Institute
+**Criado e mantido por [Matheus Lima Araujo](https://scholar.google.com.br/citations?user=lx_buUAAAAAJ&hl=en) - Swiss Federal Research Institute**
 
 [Documentação](https://araujomat.github.io/treesliceR/) · [GitHub](https://github.com/AraujoMat/treesliceR)
 :::
