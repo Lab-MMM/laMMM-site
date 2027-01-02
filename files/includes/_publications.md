@@ -21,7 +21,7 @@ Bruno Eleres Soares, Gabriel Nakamura, Fernando Geraldo de Carvalho, Mauricio Re
 :::
 
 ::: {.pub}
-Luis Felipe Pinheiro de Souza, Murilo Sversut Dias, Gabriel Nakamura, Guilherme Rogie Gonçalves Tavares, Fabrício Barreto Teresa, Geiziane Tessarolo, Fernanda A. S. Cassemiro, José Alexandre Felizola Diniz‐Filho. **Geographic patterns of Darwinian shortfall and implications for fish conservation in the Tocantins-Araguaia River basin**. *Hydrobiologia*, 853(13), 3809–3824. [doi:10.1007/s10750-026-06190-3](<https://doi.org/10.1007/s10750-026-06190-3>)
+Laura Barreto de Paula-Souza, Murilo Sversut Dias, Gabriel Nakamura, Guilherme Rogie Gonçalves Tavares, Fabrício Barreto Teresa, Geiziane Tessarolo, Fernanda A. S. Cassemiro, José Alexandre Felizola Diniz‐Filho. **Geographic patterns of Darwinian shortfall and implications for fish conservation in the Tocantins-Araguaia River basin**. *Hydrobiologia*, 853(13), 3809–3824. [doi:10.1007/s10750-026-06190-3](<https://doi.org/10.1007/s10750-026-06190-3>)
 :::
 
 ::: {.pub}
