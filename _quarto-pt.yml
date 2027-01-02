@@ -6,11 +6,7 @@ website:
       - text: Início
         href: index.qmd
       - text: Pesquisa
-        menu:
-          - text: Áreas de pesquisa
-            href: research.qmd
-          - text: Projetos
-            href: projects.qmd
+        href: research.qmd
       - text: Equipe
         href: people.qmd
       - text: Publicações
@@ -24,6 +20,6 @@ website:
       - text: Contato
         href: contact.qmd
   page-footer:
-    right: "Macroevolução · Macroecologia · Métodos"
+    right: "Macroevolução · Macroecologia · Métodos Quantitativos"
 
 lang: pt-BR

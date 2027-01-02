@@ -53,7 +53,7 @@ listing:   # Comment the listing section and delete corresponding lines in the i
 
 :::{#hero-heading}
 
-The **M³ Lab (Macroevolution, Macroecology and Methods)** is a research group based at the Institute of Biological Sciences of the Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil.
+The **LaMMM or M³ Lab (Macroevolution, Macroecology and Methods)** is a research group based at the Institute of Biological Sciences of the Federal University of Minas Gerais (UFMG), Belo Horizonte, Brazil.
 
 We investigate the patterns and processes underlying biodiversity across spatial and temporal scales. Our research integrates macroecology, macroevolution and biogeography with quantitative methods to understand how biodiversity originates, is distributed and changes through time.
 

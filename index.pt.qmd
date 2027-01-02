@@ -53,7 +53,7 @@ listing:   # Comment the listing section and delete corresponding lines in the i
 
 :::{#hero-heading}
 
-O **Laboratório M³ (Macroevolução, Macroecologia e Métodos)** é um grupo de pesquisa sediado no Instituto de Ciências Biológicas da Universidade Federal de Minas Gerais (UFMG), em Belo Horizonte, Brasil.
+O **O LaMMM, ou M³ (Macroevolução, Macroecologia e Métodos Quantitativos)** é um grupo de pesquisa sediado no Instituto de Ciências Biológicas da Universidade Federal de Minas Gerais (UFMG), em Belo Horizonte, Brasil.
 
 Investigamos os padrões e processos que estruturam a biodiversidade em diferentes escalas espaciais e temporais. Nossa pesquisa integra macroecologia, macroevolução e biogeografia a métodos quantitativos para compreender como a biodiversidade se origina, se distribui e se transforma ao longo do tempo.
 

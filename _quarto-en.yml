@@ -4,11 +4,7 @@ website:
       - text: Home
         href: index.qmd
       - text: Research
-        menu:
-          - text: Research areas
-            href: research.qmd
-          - text: Projects
-            href: projects.qmd
+        href: research.qmd
       - text: People
         href: people.qmd
       - text: Publications

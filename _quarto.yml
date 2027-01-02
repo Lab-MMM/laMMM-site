@@ -7,16 +7,15 @@ project:
 website:
   title: "M³"
   description: "Laboratory of Macroecology, Macroevolution and Methods"
-  site-url: "https://lab-mmm.github.io/laMMM-site/"
+  site-url: "https://lab-mmm.github.io/laMMM-site"   
 
   navbar:
+    title: false                                     # show only the logo
     logo: "files/images/lab_logo_pt.png"
     logo-alt: "M³ Laboratory logo"
-    logo-href: "/laMMM-site/"
-    background: light
     right:
       - icon: github
-        href: https://github.com/LAMMM
+        href: https://github.com/Lab-MMM             
 
   search:
     location: navbar

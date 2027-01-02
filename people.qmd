@@ -16,23 +16,6 @@ listing:
     - /people/cesar_fernandes.yml
     - /people/lourdes_guadalupe.yml
 
-- id: lab-alumni
-  sort:
-    - "ended desc"
-    - "lastname asc"
-  type: table
-  fields: [image, title, subtitle, started, ended]
-  image-height: 25px
-  field-display-names:
-      title: "Name"
-      subtitle: "Role"
-      started: "Start"
-      ended: "End"
-  contents:
-    - /people/phd-alumni.yml
-    - /people/masters-alumni.yml
-    - /people/undergraduate-alumni.yml
-
 page-navigation: false
 title-block-banner: false
 toc: false
@@ -47,7 +30,7 @@ format:
 :::{#lab-member}
 :::
 
-## Alumni
+<!-- ## Alumni -->
 
-:::{#lab-alumni}
-:::
+<!-- :::{#lab-alumni} -->
+<!-- ::: -->
