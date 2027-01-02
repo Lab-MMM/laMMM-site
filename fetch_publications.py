@@ -5,6 +5,10 @@ FROM_DATE = ""  # e.g. "2018-01-01" to skip older papers; "" keeps everything
 OUTPUT = "files/includes/_publications.md"
 ORCID = re.compile(r"\d{4}-\d{4}-\d{4}-\d{3}[\dX]")
 
+FIXES = {}
+if os.path.exists("corrections.json"):
+    with open("corrections.json", encoding="utf-8") as f:
+        FIXES = {k.lower(): v for k, v in json.load(f).items()}
 
 def read_lines(path):
     if not os.path.exists(path):
@@ -36,6 +40,9 @@ def clean(text):
 
 
 def entry(w):
+    doi = (w.get("doi") or "").lower().replace("https://doi.org/", "")
+    if doi in FIXES:
+        return f"::: {{.pub}}\n{FIXES[doi]} [doi:{doi}](<https://doi.org/{doi}>)\n:::\n"
     names = ", ".join(clean(a["author"]["display_name"]) for a in w["authorships"])
     location = w.get("primary_location") or {}
     journal = clean((location.get("source") or {}).get("display_name"))
